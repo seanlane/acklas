@@ -218,7 +218,7 @@ const About = () => {
               AGPL-3.0 license. Map data and fonts have their own licenses.
             </p>
             <p>
-              <b>Why did you make this?</b> I came across <a href="https://ipv4.games">IPv4 Games</a> 
+              <b>Why did you make this?</b> I came across <a href="https://ipv4.games">IPv4 Games</a>{' '} 
               and thought it was awesome. Having worked with DNS at AWS Route53 previously, 
               I originally thought about a DNS version using TLDs, but that didn't pan 
               out. Then I started using Cloudflare Workers and thought about a 
