@@ -1,5 +1,7 @@
 # acklas
 
+[![Acklas claim badge for sean](https://acklas.com/claim/sean/badge.svg)](https://acklas.com)
+
 Acklas is a territory game played with internet routing. Clients submit claims from real anycast measurements; those claims are scored over time; the frontend draws who holds each territory.
 
 Live site: [acklas.com](https://acklas.com). Staging: [dev.acklas.com](https://dev.acklas.com).
