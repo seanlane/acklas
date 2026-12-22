@@ -1,0 +1,47 @@
+/* Design tokens + chrome class skeletons. */
+:root {
+  --paper: #fbf9f2;
+  --ink: #000;
+  --rule: #000;
+  --hair: #c9c5b6;
+  --muted: #5d5a4c;
+  --fog: #efece2;
+  --water: #dce9f1;
+  --hot: #b8621b;
+  --ok: #1a7a33;
+
+  --f1: #c0392b;
+  --f2: #2e64c8;
+  --f3: #2e8b45;
+  --f4: #d9a520;
+  --f5: #7b3fa0;
+  --f6: #0f766e;
+  --f7: #e0731d;
+  --f8: #d6479a;
+  --f9: #4a6741;
+  --f10: #3949ab;
+  --f11: #8fae1b;
+  --f12: #6d4c41;
+  --fo: #a9a493;
+  --me: #2e64c8; /* alias of --f2 */
+
+  --hdr: 40px;
+
+  --font-chrome: "Jost", "Futura", "Century Gothic", sans-serif;
+  --font-data: "IBM Plex Sans Condensed", "Helvetica Neue Condensed", "Arial Narrow",
+    sans-serif;
+  --font-mono: "IBM Plex Mono", "ui-monospace", "SFMono-Regular", "Menlo", monospace;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+}

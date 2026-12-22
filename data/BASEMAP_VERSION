@@ -1,0 +1,8 @@
+# Pinned Protomaps daily build for the self-hosted basemap (mapcast-7wh.1).
+# Re-extract only when a style-package bump or a boundary correction matters.
+# Archive is R2 object basemap-v1.pmtiles — not in git.
+source=https://build.protomaps.com/20261009.pmtiles
+maxzoom=10
+archive=basemap-v1.pmtiles
+style_version=4.15.2
+osm_replication=2026-10-09T04:00:00Z

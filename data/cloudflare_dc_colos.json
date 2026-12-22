@@ -1,0 +1,2786 @@
+{
+  "AAE": {
+    "cca2": "DZ",
+    "city": "Annabah",
+    "lat": 36.822201,
+    "lon": 7.80917,
+    "name": "Annaba, Algeria",
+    "region": "Africa"
+  },
+  "ABJ": {
+    "cca2": "CI",
+    "city": "Abidjan",
+    "lat": 5.26139,
+    "lon": -3.92629,
+    "name": "Abidjan, Co\u0302te d\u2019Ivoire",
+    "region": "Africa"
+  },
+  "ABQ": {
+    "cca2": "US",
+    "city": "Albuquerque",
+    "lat": 35.040199,
+    "lon": -106.609001,
+    "name": "Albuquerque, United States",
+    "region": "North America"
+  },
+  "ACC": {
+    "cca2": "GH",
+    "city": "Accra",
+    "lat": 5.60519,
+    "lon": -0.166786,
+    "name": "Accra, Ghana",
+    "region": "Africa"
+  },
+  "ACX": {
+    "cca2": "CN",
+    "city": "Xingyi",
+    "lat": 25.0987883,
+    "lon": 104.8887126,
+    "name": "Xingyi, China",
+    "region": "Asia"
+  },
+  "ADB": {
+    "cca2": "TR",
+    "city": "Izmir",
+    "lat": 38.2924,
+    "lon": 27.157,
+    "name": "Izmir, Turkey",
+    "region": "Europe"
+  },
+  "ADD": {
+    "cca2": "ET",
+    "city": "Addis Ababa",
+    "lat": 8.97789,
+    "lon": 38.799301,
+    "name": "Addis Ababa, Ethiopia",
+    "region": "Africa"
+  },
+  "ADL": {
+    "cca2": "AU",
+    "city": "Adelaide",
+    "lat": -34.945,
+    "lon": 138.531006,
+    "name": "Adelaide, Australia",
+    "region": "Oceania"
+  },
+  "AGR": {
+    "cca2": "IN",
+    "city": "Agra",
+    "lat": 27.1558,
+    "lon": 77.960899,
+    "name": "Agra, India",
+    "region": "Asia Pacific"
+  },
+  "AIP": {
+    "cca2": "IN",
+    "city": "Jalandhar",
+    "lat": 31.4338,
+    "lon": 75.758797,
+    "name": "Jalandhar, India",
+    "region": "Asia Pacific"
+  },
+  "AKL": {
+    "cca2": "NZ",
+    "city": "Auckland",
+    "lat": -37.008099,
+    "lon": 174.792007,
+    "name": "Auckland, New Zealand",
+    "region": "Oceania"
+  },
+  "AKX": {
+    "cca2": "KZ",
+    "city": "Aktyubinsk",
+    "lat": 50.2458,
+    "lon": 57.206699,
+    "name": "Aktobe, Kazakhstan",
+    "region": "Europe"
+  },
+  "ALA": {
+    "cca2": "KZ",
+    "city": "Almaty",
+    "lat": 43.3521,
+    "lon": 77.040497,
+    "name": "Almaty, Kazakhstan",
+    "region": "Europe"
+  },
+  "ALG": {
+    "cca2": "DZ",
+    "city": "Algiers",
+    "lat": 36.691002,
+    "lon": 3.21541,
+    "name": "Algiers, Algeria",
+    "region": "Africa"
+  },
+  "AMD": {
+    "cca2": "IN",
+    "city": "Ahmedabad",
+    "lat": 23.0772,
+    "lon": 72.634697,
+    "name": "Ahmedabad, India",
+    "region": "Asia Pacific"
+  },
+  "AMM": {
+    "cca2": "JO",
+    "city": "Amman",
+    "lat": 31.722601,
+    "lon": 35.993198,
+    "name": "Amman, Jordan",
+    "region": "Middle East"
+  },
+  "AMS": {
+    "cca2": "NL",
+    "city": "Amsterdam",
+    "lat": 52.308601,
+    "lon": 4.76389,
+    "name": "Amsterdam, Netherlands",
+    "region": "Europe"
+  },
+  "ANC": {
+    "cca2": "US",
+    "city": "Anchorage",
+    "lat": 61.1744,
+    "lon": -149.996002,
+    "name": "Anchorage, United States",
+    "region": "North America"
+  },
+  "ARI": {
+    "cca2": "CL",
+    "city": "Arica",
+    "lat": -18.348499,
+    "lon": -70.338699,
+    "name": "Arica, Chile",
+    "region": "South America"
+  },
+  "ARN": {
+    "cca2": "SE",
+    "city": "Stockholm",
+    "lat": 59.651901,
+    "lon": 17.9186,
+    "name": "Stockholm, Sweden",
+    "region": "Europe"
+  },
+  "ARU": {
+    "cca2": "BR",
+    "city": "Aracatuba",
+    "lat": -21.1413,
+    "lon": -50.424702,
+    "name": "Aracatuba, Brazil",
+    "region": "South America"
+  },
+  "ASK": {
+    "cca2": "CI",
+    "city": "Yamoussoukro",
+    "lat": 6.90317,
+    "lon": -5.36558,
+    "name": "Yamoussoukro, Co\u0302te d\u2019Ivoire",
+    "region": "Africa"
+  },
+  "ASU": {
+    "cca2": "PY",
+    "city": "Asuncion",
+    "lat": -25.24,
+    "lon": -57.52,
+    "name": "Asuncio\u0301n, Paraguay",
+    "region": "South America"
+  },
+  "ATH": {
+    "cca2": "GR",
+    "city": "Athens",
+    "lat": 37.936401,
+    "lon": 23.9445,
+    "name": "Athens, Greece",
+    "region": "Europe"
+  },
+  "ATL": {
+    "cca2": "US",
+    "city": "Atlanta",
+    "lat": 33.6367,
+    "lon": -84.428101,
+    "name": "Atlanta, United States",
+    "region": "North America"
+  },
+  "AUS": {
+    "cca2": "US",
+    "city": "Austin",
+    "lat": 30.1945,
+    "lon": -97.669899,
+    "name": "Austin, United States",
+    "region": "North America"
+  },
+  "AVA": {
+    "cca2": "CN",
+    "city": "Anshun",
+    "lat": 26.2461213,
+    "lon": 105.9321548,
+    "name": "Anshun, China",
+    "region": "Asia"
+  },
+  "BAH": {
+    "cca2": "BH",
+    "city": "Manama",
+    "lat": 26.2708,
+    "lon": 50.633598,
+    "name": "Manama, Bahrain",
+    "region": "Middle East"
+  },
+  "BAQ": {
+    "cca2": "CO",
+    "city": "Barranquilla",
+    "lat": 10.8896,
+    "lon": -74.7808,
+    "name": "Barranquilla, Colombia",
+    "region": "South America"
+  },
+  "BBI": {
+    "cca2": "IN",
+    "city": "Bhubaneswar",
+    "lat": 20.2444,
+    "lon": 85.817802,
+    "name": "Bhubaneswar, India",
+    "region": "Asia Pacific"
+  },
+  "BCN": {
+    "cca2": "ES",
+    "city": "Barcelona",
+    "lat": 41.2971,
+    "lon": 2.07846,
+    "name": "Barcelona, Spain",
+    "region": "Europe"
+  },
+  "BDQ": {
+    "cca2": "IN",
+    "city": "Vadodara",
+    "lat": 22.336201,
+    "lon": 73.226303,
+    "name": "Jamnagar, India",
+    "region": "Asia Pacific"
+  },
+  "BEG": {
+    "cca2": "RS",
+    "city": "Belgrad",
+    "lat": 44.818401,
+    "lon": 20.309099,
+    "name": "Belgrade, Serbia",
+    "region": "Europe"
+  },
+  "BEL": {
+    "cca2": "BR",
+    "city": "Belem",
+    "lat": -1.37925,
+    "lon": -48.476299,
+    "name": "Bele\u0301m, Brazil",
+    "region": "South America"
+  },
+  "BEY": {
+    "cca2": "LB",
+    "city": "Beirut",
+    "lat": 33.8209,
+    "lon": 35.4884,
+    "name": "Beirut, Lebanon",
+    "region": "Middle East"
+  },
+  "BGI": {
+    "cca2": "BB",
+    "city": "Bridgetown",
+    "lat": 13.0746,
+    "lon": -59.4925,
+    "name": "Bridgetown, Barbados",
+    "region": "North America"
+  },
+  "BGR": {
+    "cca2": "US",
+    "city": "Bangor",
+    "lat": 44.8074,
+    "lon": -68.828102,
+    "name": "Bangor, United States",
+    "region": "North America"
+  },
+  "BGW": {
+    "cca2": "IQ",
+    "city": "Baghdad",
+    "lat": 33.262501,
+    "lon": 44.2346,
+    "name": "Baghdad, Iraq",
+    "region": "Middle East"
+  },
+  "BKK": {
+    "cca2": "TH",
+    "city": "Bangkok",
+    "lat": 13.6811,
+    "lon": 100.747002,
+    "name": "Bangkok, Thailand",
+    "region": "Asia Pacific"
+  },
+  "BLR": {
+    "cca2": "IN",
+    "city": "Bangalore",
+    "lat": 13.1979,
+    "lon": 77.706299,
+    "name": "Bangalore, India",
+    "region": "Asia Pacific"
+  },
+  "BNA": {
+    "cca2": "US",
+    "city": "Nashville",
+    "lat": 36.1245,
+    "lon": -86.6782,
+    "name": "Nashville, United States",
+    "region": "North America"
+  },
+  "BNE": {
+    "cca2": "AU",
+    "city": "Brisbane",
+    "lat": -27.384199,
+    "lon": 153.117004,
+    "name": "Brisbane, Australia",
+    "region": "Oceania"
+  },
+  "BNU": {
+    "cca2": "",
+    "city": "Blumenau",
+    "lat": -26.9090107,
+    "lon": -49.0769797,
+    "name": "Blumenau, Santa Catarina, Brazil",
+    "region": ""
+  },
+  "BOD": {
+    "cca2": "FR",
+    "city": "Bordeaux/Merignac",
+    "lat": 44.8283,
+    "lon": -0.715556,
+    "name": "Bordeaux, France",
+    "region": "Europe"
+  },
+  "BOG": {
+    "cca2": "CO",
+    "city": "Bogota",
+    "lat": 4.70159,
+    "lon": -74.1469,
+    "name": "Bogota\u0301, Colombia",
+    "region": "South America"
+  },
+  "BOM": {
+    "cca2": "IN",
+    "city": "Mumbai",
+    "lat": 19.088699,
+    "lon": 72.867897,
+    "name": "Mumbai, India",
+    "region": "Asia Pacific"
+  },
+  "BOS": {
+    "cca2": "US",
+    "city": "Boston",
+    "lat": 42.3643,
+    "lon": -71.005203,
+    "name": "Boston, United States",
+    "region": "North America"
+  },
+  "BRU": {
+    "cca2": "BE",
+    "city": "Brussels",
+    "lat": 50.901402,
+    "lon": 4.48444,
+    "name": "Brussels, Belgium",
+    "region": "Europe"
+  },
+  "BSB": {
+    "cca2": "BR",
+    "city": "Brasilia",
+    "lat": -15.869167,
+    "lon": -47.920834,
+    "name": "Brasilia, Brazil",
+    "region": "South America"
+  },
+  "BSR": {
+    "cca2": "IQ",
+    "city": "Basrah",
+    "lat": 30.549101,
+    "lon": 47.662102,
+    "name": "Basra, Iraq",
+    "region": "Middle East"
+  },
+  "BTS": {
+    "cca2": "SK",
+    "city": "Bratislava",
+    "lat": 48.1702,
+    "lon": 17.2127,
+    "name": "Bratislava, Slovakia",
+    "region": "Europe"
+  },
+  "BUD": {
+    "cca2": "HU",
+    "city": "Budapest",
+    "lat": 47.436901,
+    "lon": 19.2556,
+    "name": "Budapest, Hungary",
+    "region": "Europe"
+  },
+  "BWN": {
+    "cca2": "BN",
+    "city": "Bandar Seri Begawan",
+    "lat": 4.9442,
+    "lon": 114.928001,
+    "name": "Bandar Seri Begawan, Brunei",
+    "region": "Asia Pacific"
+  },
+  "CAI": {
+    "cca2": "EG",
+    "city": "Cairo",
+    "lat": 30.121901,
+    "lon": 31.4056,
+    "name": "Cairo, Egypt",
+    "region": "Africa"
+  },
+  "CAN": {
+    "cca2": "CN",
+    "city": "Guangzhou",
+    "lat": 23.1342244,
+    "lon": 113.2609838,
+    "name": "Guangzhou, China",
+    "region": "Asia"
+  },
+  "CAW": {
+    "cca2": "BR",
+    "city": "Campos Dos Goytacazes",
+    "lat": -21.698299,
+    "lon": -41.301701,
+    "name": "Campos dos Goytacazes, Brazil",
+    "region": "South America"
+  },
+  "CBR": {
+    "cca2": "AU",
+    "city": "Canberra",
+    "lat": -35.3069,
+    "lon": 149.195007,
+    "name": "Canberra, Australia",
+    "region": "Oceania"
+  },
+  "CCP": {
+    "cca2": "",
+    "city": "Concepci\u00f3n",
+    "lat": -36.8273131,
+    "lon": -73.0491995,
+    "name": "Concepci\u00f3n, Chile",
+    "region": ""
+  },
+  "CCU": {
+    "cca2": "IN",
+    "city": "Kolkata",
+    "lat": 22.654699,
+    "lon": 88.446701,
+    "name": "Kolkata, India",
+    "region": "Asia Pacific"
+  },
+  "CDG": {
+    "cca2": "FR",
+    "city": "Paris",
+    "lat": 49.012798,
+    "lon": 2.55,
+    "name": "Paris, France",
+    "region": "Europe"
+  },
+  "CEB": {
+    "cca2": "PH",
+    "city": "Lapu-Lapu City",
+    "lat": 10.3075,
+    "lon": 123.978996,
+    "name": "Cebu, Philippines",
+    "region": "Asia Pacific"
+  },
+  "CFC": {
+    "cca2": "BR",
+    "city": "Ca\u00e7ador",
+    "lat": -26.7762,
+    "lon": -51.0125,
+    "name": "Cacador, Brazil",
+    "region": "South America"
+  },
+  "CGB": {
+    "cca2": "BR",
+    "city": "Cuiaba",
+    "lat": -15.6529,
+    "lon": -56.116699,
+    "name": "Cuiaba, Brazil",
+    "region": "South America"
+  },
+  "CGD": {
+    "cca2": "CN",
+    "city": "Changde",
+    "lat": 29.0322222,
+    "lon": 111.6780556,
+    "name": "Changde, China",
+    "region": "Asia"
+  },
+  "CGK": {
+    "cca2": "ID",
+    "city": "Jakarta",
+    "lat": -6.12557,
+    "lon": 106.655998,
+    "name": "Jakarta, Indonesia",
+    "region": "Asia Pacific"
+  },
+  "CGO": {
+    "cca2": "CN",
+    "city": "Zhengzhou",
+    "lat": 34.7547787,
+    "lon": 113.6710421,
+    "name": "Zhengzhou, China",
+    "region": "Asia"
+  },
+  "CGP": {
+    "cca2": "BD",
+    "city": "Chittagong",
+    "lat": 22.249599,
+    "lon": 91.813301,
+    "name": "Chittagong, Bangladesh",
+    "region": "Asia Pacific"
+  },
+  "CGY": {
+    "cca2": "PH",
+    "city": "Cagayan De Oro City",
+    "lat": 8.41562,
+    "lon": 124.611,
+    "name": "Cagayan de Oro, Philippines",
+    "region": "Asia Pacific"
+  },
+  "CHC": {
+    "cca2": "NZ",
+    "city": "Christchurch",
+    "lat": -43.489399,
+    "lon": 172.531998,
+    "name": "Christchurch, New Zealand",
+    "region": "Oceania"
+  },
+  "CJB": {
+    "cca2": "IN",
+    "city": "Coimbatore",
+    "lat": 11.03,
+    "lon": 77.043404,
+    "name": "Coimbatore, India",
+    "region": "Asia Pacific"
+  },
+  "CKG": {
+    "cca2": "CN",
+    "city": "Chongqing",
+    "lat": 29.566821,
+    "lon": 106.5474325,
+    "name": "Chongqing, China",
+    "region": "Asia"
+  },
+  "CLE": {
+    "cca2": "US",
+    "city": "Cleveland",
+    "lat": 41.411701,
+    "lon": -81.8498,
+    "name": "Cleveland, United States",
+    "region": "North America"
+  },
+  "CLO": {
+    "cca2": "CO",
+    "city": "Cali",
+    "lat": 3.54322,
+    "lon": -76.3816,
+    "name": "Cali, Colombia",
+    "region": "South America"
+  },
+  "CLT": {
+    "cca2": "US",
+    "city": "Charlotte",
+    "lat": 35.214001,
+    "lon": -80.9431,
+    "name": "Charlotte, United States",
+    "region": "North America"
+  },
+  "CMB": {
+    "cca2": "LK",
+    "city": "Colombo",
+    "lat": 7.18076,
+    "lon": 79.884102,
+    "name": "Colombo, Sri Lanka",
+    "region": "Asia Pacific"
+  },
+  "CMH": {
+    "cca2": "US",
+    "city": "Columbus",
+    "lat": 39.998001,
+    "lon": -82.891899,
+    "name": "Columbus, United States",
+    "region": "North America"
+  },
+  "CNF": {
+    "cca2": "BR",
+    "city": "Belo Horizonte",
+    "lat": -19.624443,
+    "lon": -43.971943,
+    "name": "Belo Horizonte, Brazil",
+    "region": "South America"
+  },
+  "CNN": {
+    "cca2": "IN",
+    "city": "Mattanur",
+    "lat": 11.92,
+    "lon": 75.55,
+    "name": "Kannur, India",
+    "region": "Asia Pacific"
+  },
+  "CNX": {
+    "cca2": "TH",
+    "city": "Chiang Mai",
+    "lat": 18.7668,
+    "lon": 98.962601,
+    "name": "Chiang Mai, Thailand",
+    "region": "Asia Pacific"
+  },
+  "COK": {
+    "cca2": "IN",
+    "city": "Cochin",
+    "lat": 10.152,
+    "lon": 76.401901,
+    "name": "Kochi, India",
+    "region": "Asia Pacific"
+  },
+  "COR": {
+    "cca2": "AR",
+    "city": "Cordoba",
+    "lat": -31.323601,
+    "lon": -64.208,
+    "name": "Co\u0301rdoba, Argentina",
+    "region": "South America"
+  },
+  "CPH": {
+    "cca2": "DK",
+    "city": "Copenhagen",
+    "lat": 55.617901,
+    "lon": 12.656,
+    "name": "Copenhagen, Denmark",
+    "region": "Europe"
+  },
+  "CPT": {
+    "cca2": "ZA",
+    "city": "Cape Town",
+    "lat": -33.964802,
+    "lon": 18.6017,
+    "name": "Cape Town, South Africa",
+    "region": "Africa"
+  },
+  "CRK": {
+    "cca2": "PH",
+    "city": "Mabalacat",
+    "lat": 15.186,
+    "lon": 120.559998,
+    "name": "Tarlac City, Philippines",
+    "region": "Asia Pacific"
+  },
+  "CSX": {
+    "cca2": "CN",
+    "city": "Changsha",
+    "lat": 28.2310931,
+    "lon": 112.9330828,
+    "name": "Changsha, China",
+    "region": "Asia"
+  },
+  "CTU": {
+    "cca2": "CN",
+    "city": "Chengdu",
+    "lat": 30.6607989,
+    "lon": 104.0649586,
+    "name": "Chengdu, China",
+    "region": "Asia"
+  },
+  "CVG": {
+    "cca2": "US",
+    "city": "Hebron",
+    "lat": 39.048801,
+    "lon": -84.667801,
+    "name": "Cincinnati, United States",
+    "region": "North America"
+  },
+  "CWB": {
+    "cca2": "BR",
+    "city": "Curitiba",
+    "lat": -25.5285,
+    "lon": -49.1758,
+    "name": "Curitiba, Brazil",
+    "region": "South America"
+  },
+  "CZL": {
+    "cca2": "DZ",
+    "city": "Constantine",
+    "lat": 36.276001,
+    "lon": 6.62039,
+    "name": "Constantine, Algeria",
+    "region": "Africa"
+  },
+  "CZX": {
+    "cca2": "CN",
+    "city": "Changzhou",
+    "lat": 31.7813351,
+    "lon": 119.9502255,
+    "name": "Changzhou, China",
+    "region": "Asia"
+  },
+  "DAC": {
+    "cca2": "BD",
+    "city": "Dhaka",
+    "lat": 23.843347,
+    "lon": 90.397783,
+    "name": "Dhaka, Bangladesh",
+    "region": "Asia Pacific"
+  },
+  "DAD": {
+    "cca2": "VN",
+    "city": "Da Nang",
+    "lat": 16.0439,
+    "lon": 108.198997,
+    "name": "Da Nang, Vietnam",
+    "region": "Asia Pacific"
+  },
+  "DAR": {
+    "cca2": "TZ",
+    "city": "Dar es Salaam",
+    "lat": -6.87811,
+    "lon": 39.202599,
+    "name": "Dar es Salaam, Tanzania",
+    "region": "Africa"
+  },
+  "DED": {
+    "cca2": "",
+    "city": "Dehradun",
+    "lat": 30.3156964,
+    "lon": 78.0374686,
+    "name": "Dehradun, Uttarakhand, India",
+    "region": ""
+  },
+  "DEL": {
+    "cca2": "IN",
+    "city": "New Delhi",
+    "lat": 28.5665,
+    "lon": 77.103104,
+    "name": "New Delhi, India",
+    "region": "Asia Pacific"
+  },
+  "DEN": {
+    "cca2": "US",
+    "city": "Denver",
+    "lat": 39.861698,
+    "lon": -104.672997,
+    "name": "Denver, United States",
+    "region": "North America"
+  },
+  "DFW": {
+    "cca2": "US",
+    "city": "Dallas-Fort Worth",
+    "lat": 32.896801,
+    "lon": -97.038002,
+    "name": "Dallas, United States",
+    "region": "North America"
+  },
+  "DKR": {
+    "cca2": "SN",
+    "city": "Dakar",
+    "lat": 14.7397,
+    "lon": -17.4902,
+    "name": "Dakar, Senegal",
+    "region": "Africa"
+  },
+  "DLA": {
+    "cca2": "CM",
+    "city": "Douala",
+    "lat": 4.00608,
+    "lon": 9.71948,
+    "name": "Douala, Cameroon",
+    "region": "Africa"
+  },
+  "DLC": {
+    "cca2": "CN",
+    "city": "Dalian",
+    "lat": 38.9139758,
+    "lon": 121.6096175,
+    "name": "Dalian, China",
+    "region": "Asia"
+  },
+  "DME": {
+    "cca2": "RU",
+    "city": "Moscow",
+    "lat": 55.408798,
+    "lon": 37.9063,
+    "name": "Moscow, Russia",
+    "region": "Europe"
+  },
+  "DMM": {
+    "cca2": "SA",
+    "city": "Ad Dammam",
+    "lat": 26.471201,
+    "lon": 49.797901,
+    "name": "Dammam, Saudi Arabia",
+    "region": "Middle East"
+  },
+  "DOH": {
+    "cca2": "QA",
+    "city": "Doha",
+    "lat": 25.260595,
+    "lon": 51.613767,
+    "name": "Doha, Qatar",
+    "region": "Middle East"
+  },
+  "DPS": {
+    "cca2": "ID",
+    "city": "Denpasar-Bali Island",
+    "lat": -8.74817,
+    "lon": 115.167,
+    "name": "Denpasar, Indonesia",
+    "region": "Asia Pacific"
+  },
+  "DTW": {
+    "cca2": "US",
+    "city": "Detroit",
+    "lat": 42.212399,
+    "lon": -83.353401,
+    "name": "Detroit, United States",
+    "region": "North America"
+  },
+  "DUB": {
+    "cca2": "IE",
+    "city": "Dublin",
+    "lat": 53.421299,
+    "lon": -6.27007,
+    "name": "Dublin, Ireland",
+    "region": "Europe"
+  },
+  "DUR": {
+    "cca2": "ZA",
+    "city": "Durban",
+    "lat": -29.614444,
+    "lon": 31.119722,
+    "name": "Durban, South Africa",
+    "region": "Africa"
+  },
+  "DUS": {
+    "cca2": "DE",
+    "city": "Dusseldorf",
+    "lat": 51.289501,
+    "lon": 6.76678,
+    "name": "Du\u0308sseldorf, Germany",
+    "region": "Europe"
+  },
+  "DXB": {
+    "cca2": "AE",
+    "city": "Dubai",
+    "lat": 25.2528,
+    "lon": 55.364399,
+    "name": "Dubai, United Arab Emirates",
+    "region": "Middle East"
+  },
+  "DYU": {
+    "cca2": "TJ",
+    "city": "Dushanbe",
+    "lat": 38.543301,
+    "lon": 68.824997,
+    "name": "Dushanbe, Tajikistan",
+    "region": "Asia Pacific"
+  },
+  "EBB": {
+    "cca2": "UG",
+    "city": "Kampala",
+    "lat": 0.042386,
+    "lon": 32.443501,
+    "name": "Kampala, Uganda",
+    "region": "Africa"
+  },
+  "EBL": {
+    "cca2": "IQ",
+    "city": "Arbil",
+    "lat": 36.237598,
+    "lon": 43.9632,
+    "name": "Erbil, Iraq",
+    "region": "Middle East"
+  },
+  "EVN": {
+    "cca2": "AM",
+    "city": "Yerevan",
+    "lat": 40.147301,
+    "lon": 44.395901,
+    "name": "Yerevan, Armenia",
+    "region": "Middle East"
+  },
+  "EWR": {
+    "cca2": "US",
+    "city": "Newark",
+    "lat": 40.692501,
+    "lon": -74.168701,
+    "name": "Newark, United States",
+    "region": "North America"
+  },
+  "EZE": {
+    "cca2": "AR",
+    "city": "Ezeiza",
+    "lat": -34.8222,
+    "lon": -58.5358,
+    "name": "Buenos Aires, Argentina",
+    "region": "South America"
+  },
+  "FCO": {
+    "cca2": "IT",
+    "city": "Rome",
+    "lat": 41.804501,
+    "lon": 12.2508,
+    "name": "Rome, Italy",
+    "region": "Europe"
+  },
+  "FIH": {
+    "cca2": "CD",
+    "city": "Kinshasa",
+    "lat": -4.38575,
+    "lon": 15.4446,
+    "name": "Kinshasa, Congo - Kinshasa",
+    "region": "Africa"
+  },
+  "FLN": {
+    "cca2": "BR",
+    "city": "Florianopolis",
+    "lat": -27.670279,
+    "lon": -48.552502,
+    "name": "Florianopolis, Brazil",
+    "region": "South America"
+  },
+  "FOC": {
+    "cca2": "CN",
+    "city": "Fuzhou",
+    "lat": 26.0613889,
+    "lon": 119.3061111,
+    "name": "Fuzhou, China",
+    "region": "Asia"
+  },
+  "FOR": {
+    "cca2": "BR",
+    "city": "Fortaleza",
+    "lat": -3.77628,
+    "lon": -38.5326,
+    "name": "Fortaleza, Brazil",
+    "region": "South America"
+  },
+  "FRA": {
+    "cca2": "DE",
+    "city": "Frankfurt-am-Main",
+    "lat": 50.026402,
+    "lon": 8.54313,
+    "name": "Frankfurt, Germany",
+    "region": "Europe"
+  },
+  "FRU": {
+    "cca2": "KG",
+    "city": "Bishkek",
+    "lat": 43.061272,
+    "lon": 74.477508,
+    "name": "Bishkek, Kyrgyzstan",
+    "region": "Asia Pacific"
+  },
+  "FSD": {
+    "cca2": "US",
+    "city": "Sioux Falls",
+    "lat": 43.582001,
+    "lon": -96.741898,
+    "name": "Sioux Falls, United States",
+    "region": "North America"
+  },
+  "FUK": {
+    "cca2": "JP",
+    "city": "Fukuoka",
+    "lat": 33.585899,
+    "lon": 130.451004,
+    "name": "Fukuoka, Japan",
+    "region": "Asia Pacific"
+  },
+  "FUO": {
+    "cca2": "CN",
+    "city": "Foshan",
+    "lat": 23.0332472,
+    "lon": 113.1185226,
+    "name": "Foshan, China",
+    "region": "Asia"
+  },
+  "GBE": {
+    "cca2": "BW",
+    "city": "Gaborone",
+    "lat": -24.555201,
+    "lon": 25.9182,
+    "name": "Gaborone, Botswana",
+    "region": "Africa"
+  },
+  "GDL": {
+    "cca2": "MX",
+    "city": "Guadalajara",
+    "lat": 20.521799,
+    "lon": -103.310997,
+    "name": "Guadalajara, Mexico",
+    "region": "North America"
+  },
+  "GEO": {
+    "cca2": "GY",
+    "city": "Georgetown",
+    "lat": 6.49855,
+    "lon": -58.254101,
+    "name": "Georgetown, Guyana",
+    "region": "South America"
+  },
+  "GIG": {
+    "cca2": "BR",
+    "city": "Rio De Janeiro",
+    "lat": -22.809999,
+    "lon": -43.250557,
+    "name": "Rio de Janeiro, Brazil",
+    "region": "South America"
+  },
+  "GND": {
+    "cca2": "GD",
+    "city": "Saint George's",
+    "lat": 12.0042,
+    "lon": -61.786201,
+    "name": "St. George's, Grenada",
+    "region": "South America"
+  },
+  "GOT": {
+    "cca2": "SE",
+    "city": "Gothenburg",
+    "lat": 57.6628,
+    "lon": 12.2798,
+    "name": "Gothenburg, Sweden",
+    "region": "Europe"
+  },
+  "GRU": {
+    "cca2": "BR",
+    "city": "Sao Paulo",
+    "lat": -23.435556,
+    "lon": -46.473057,
+    "name": "Sa\u0303o Paulo, Brazil",
+    "region": "South America"
+  },
+  "GUA": {
+    "cca2": "GT",
+    "city": "Guatemala City",
+    "lat": 14.5833,
+    "lon": -90.527496,
+    "name": "Guatemala City, Guatemala",
+    "region": "North America"
+  },
+  "GUM": {
+    "cca2": "GU",
+    "city": "Hagatna",
+    "lat": 13.4834,
+    "lon": 144.796005,
+    "name": "Hagatna, Guam",
+    "region": "Asia Pacific"
+  },
+  "GVA": {
+    "cca2": "CH",
+    "city": "Geneva",
+    "lat": 46.238098,
+    "lon": 6.10895,
+    "name": "Geneva, Switzerland",
+    "region": "Europe"
+  },
+  "GYD": {
+    "cca2": "AZ",
+    "city": "Baku",
+    "lat": 40.467499,
+    "lon": 50.0467,
+    "name": "Baku, Azerbaijan",
+    "region": "Middle East"
+  },
+  "GYE": {
+    "cca2": "EC",
+    "city": "Guayaquil",
+    "lat": -2.15742,
+    "lon": -79.883598,
+    "name": "Guayaquil, Ecuador",
+    "region": "South America"
+  },
+  "GYN": {
+    "cca2": "BR",
+    "city": "Goiania",
+    "lat": -16.632,
+    "lon": -49.220699,
+    "name": "Goiania, Brazil",
+    "region": "South America"
+  },
+  "HAK": {
+    "cca2": "CN",
+    "city": "Chengmai",
+    "lat": 20.045833,
+    "lon": 110.341667,
+    "name": "Chengmai, China",
+    "region": "Asia"
+  },
+  "HAM": {
+    "cca2": "DE",
+    "city": "Hamburg",
+    "lat": 53.630402,
+    "lon": 9.98823,
+    "name": "Hamburg, Germany",
+    "region": "Europe"
+  },
+  "HAN": {
+    "cca2": "VN",
+    "city": "Hanoi",
+    "lat": 21.221201,
+    "lon": 105.806999,
+    "name": "Hanoi, Vietnam",
+    "region": "Asia Pacific"
+  },
+  "HBA": {
+    "cca2": "AU",
+    "city": "Hobart",
+    "lat": -42.836102,
+    "lon": 147.509995,
+    "name": "Hobart, Australia",
+    "region": "Oceania"
+  },
+  "HEL": {
+    "cca2": "FI",
+    "city": "Helsinki",
+    "lat": 60.3172,
+    "lon": 24.963301,
+    "name": "Helsinki, Finland",
+    "region": "Europe"
+  },
+  "HFA": {
+    "cca2": "IL",
+    "city": "Haifa",
+    "lat": 32.809399,
+    "lon": 35.043098,
+    "name": "Haifa, Israel",
+    "region": "Middle East"
+  },
+  "HGH": {
+    "cca2": "CN",
+    "city": "Shaoxing",
+    "lat": 30.2552778,
+    "lon": 120.1688889,
+    "name": "Shaoxing, China",
+    "region": "Asia"
+  },
+  "HKG": {
+    "cca2": "HK",
+    "city": "Hong Kong",
+    "lat": 22.308901,
+    "lon": 113.915001,
+    "name": "Hong Kong",
+    "region": "Asia Pacific"
+  },
+  "HNL": {
+    "cca2": "US",
+    "city": "Honolulu",
+    "lat": 21.318701,
+    "lon": -157.921997,
+    "name": "Honolulu, United States",
+    "region": "North America"
+  },
+  "HRE": {
+    "cca2": "ZW",
+    "city": "Harare",
+    "lat": -17.931801,
+    "lon": 31.0928,
+    "name": "Harare, Zimbabwe",
+    "region": "Africa"
+  },
+  "HYD": {
+    "cca2": "IN",
+    "city": "Hyderabad",
+    "lat": 17.231318,
+    "lon": 78.429855,
+    "name": "Hyderabad, India",
+    "region": "Asia Pacific"
+  },
+  "HYN": {
+    "cca2": "CN",
+    "city": "Taizhou",
+    "lat": 28.649018,
+    "lon": 120.9998875,
+    "name": "Taizhou, China",
+    "region": "Asia"
+  },
+  "IAD": {
+    "cca2": "US",
+    "city": "Dulles",
+    "lat": 38.9445,
+    "lon": -77.455803,
+    "name": "Ashburn, United States",
+    "region": "North America"
+  },
+  "IAH": {
+    "cca2": "US",
+    "city": "Houston",
+    "lat": 29.9844,
+    "lon": -95.3414,
+    "name": "Houston, United States",
+    "region": "North America"
+  },
+  "ICN": {
+    "cca2": "KR",
+    "city": "Seoul",
+    "lat": 37.469101,
+    "lon": 126.450996,
+    "name": "Seoul, South Korea",
+    "region": "Asia Pacific"
+  },
+  "IND": {
+    "cca2": "US",
+    "city": "Indianapolis",
+    "lat": 39.7173,
+    "lon": -86.294403,
+    "name": "Indianapolis, United States",
+    "region": "North America"
+  },
+  "ISB": {
+    "cca2": "PK",
+    "city": "Islamabad",
+    "lat": 33.616699,
+    "lon": 73.099197,
+    "name": "Islamabad, Pakistan",
+    "region": "Asia Pacific"
+  },
+  "IST": {
+    "cca2": "TR",
+    "city": "Arnavutkoy",
+    "lat": 41.262222,
+    "lon": 28.727778,
+    "name": "Istanbul, Turkey",
+    "region": "Europe"
+  },
+  "ISU": {
+    "cca2": "IQ",
+    "city": "Sulaymaniyah",
+    "lat": 35.561749,
+    "lon": 45.316738,
+    "name": "Sulaymaniyah, Iraq",
+    "region": "Middle East"
+  },
+  "IXC": {
+    "cca2": "IN",
+    "city": "Chandigarh",
+    "lat": 30.6735,
+    "lon": 76.788498,
+    "name": "Chandigarh, India",
+    "region": "Asia Pacific"
+  },
+  "JAI": {
+    "cca2": "IN",
+    "city": "Jaipur",
+    "lat": 26.8242,
+    "lon": 75.812202,
+    "name": "\u201cJaipur\u201d, India",
+    "region": "Asia Pacific"
+  },
+  "JAX": {
+    "cca2": "US",
+    "city": "Jacksonville",
+    "lat": 30.494101,
+    "lon": -81.687897,
+    "name": "Jacksonville, United States",
+    "region": "North America"
+  },
+  "JDO": {
+    "cca2": "BR",
+    "city": "Juazeiro Do Norte",
+    "lat": -7.21896,
+    "lon": -39.2701,
+    "name": "Juazeiro do Norte, Brazil",
+    "region": "South America"
+  },
+  "JED": {
+    "cca2": "SA",
+    "city": "Jeddah",
+    "lat": 21.6796,
+    "lon": 39.156502,
+    "name": "Jeddah, Saudi Arabia",
+    "region": "Middle East"
+  },
+  "JHB": {
+    "cca2": "MY",
+    "city": "Senai",
+    "lat": 1.64131,
+    "lon": 103.669998,
+    "name": "Johor Bahru, Malaysia",
+    "region": "Asia Pacific"
+  },
+  "JIB": {
+    "cca2": "DJ",
+    "city": "Djibouti City",
+    "lat": 11.5473,
+    "lon": 43.1595,
+    "name": "Djibouti, Djibouti",
+    "region": "Africa"
+  },
+  "JNB": {
+    "cca2": "ZA",
+    "city": "Johannesburg",
+    "lat": -26.133333,
+    "lon": 28.25,
+    "name": "Johannesburg, South Africa",
+    "region": "Africa"
+  },
+  "JOG": {
+    "cca2": "ID",
+    "city": "Yogyakarta-Java Island",
+    "lat": -7.78818,
+    "lon": 110.431999,
+    "name": "Yogyakarta, Indonesia",
+    "region": "Asia Pacific"
+  },
+  "JOI": {
+    "cca2": "BR",
+    "city": "Joinville",
+    "lat": -26.224501,
+    "lon": -48.797401,
+    "name": "Joinville, Brazil",
+    "region": "South America"
+  },
+  "JRG": {
+    "cca2": "IN",
+    "city": "Jharsuguda",
+    "lat": 21.9135,
+    "lon": 84.0504,
+    "name": "Sambalpur, India",
+    "region": "Asia Pacific"
+  },
+  "JXG": {
+    "cca2": "CN",
+    "city": "Jiaxing",
+    "lat": 30.267,
+    "lon": 120.153,
+    "name": "Jiaxing, China",
+    "region": "Asia"
+  },
+  "KBP": {
+    "cca2": "UA",
+    "city": "Kiev",
+    "lat": 50.345001,
+    "lon": 30.894699,
+    "name": "Kyiv, Ukraine",
+    "region": "Europe"
+  },
+  "KCH": {
+    "cca2": "MY",
+    "city": "Kuching",
+    "lat": 1.4847,
+    "lon": 110.347,
+    "name": "Kuching, Malaysia",
+    "region": "Asia Pacific"
+  },
+  "KEF": {
+    "cca2": "IS",
+    "city": "Reykjavik",
+    "lat": 63.985001,
+    "lon": -22.6056,
+    "name": "Reykjavi\u0301k, Iceland",
+    "region": "Europe"
+  },
+  "KGL": {
+    "cca2": "RW",
+    "city": "Kigali",
+    "lat": -1.96863,
+    "lon": 30.1395,
+    "name": "Kigali, Rwanda",
+    "region": "Africa"
+  },
+  "KHH": {
+    "cca2": "TW",
+    "city": "Kaohsiung City",
+    "lat": 22.577101,
+    "lon": 120.349998,
+    "name": "Kaohsiung City",
+    "region": "Asia Pacific"
+  },
+  "KHI": {
+    "cca2": "PK",
+    "city": "Karachi",
+    "lat": 24.9065,
+    "lon": 67.160797,
+    "name": "Karachi, Pakistan",
+    "region": "Asia Pacific"
+  },
+  "KHN": {
+    "cca2": "CN",
+    "city": "Nanchang",
+    "lat": 28.6833333,
+    "lon": 115.8833333,
+    "name": "Nanchang, China",
+    "region": "Asia"
+  },
+  "KIN": {
+    "cca2": "JM",
+    "city": "Kingston",
+    "lat": 17.935699,
+    "lon": -76.787498,
+    "name": "Kingston, Jamaica",
+    "region": "North America"
+  },
+  "KIV": {
+    "cca2": "MD",
+    "city": "Chis\u0326ina\u0306u",
+    "lat": 47.0158108,
+    "lon": 28.8453873,
+    "name": "Chis\u0326ina\u0306u, Moldova",
+    "region": "Europe"
+  },
+  "KIX": {
+    "cca2": "JP",
+    "city": "Osaka",
+    "lat": 34.427299,
+    "lon": 135.244003,
+    "name": "Osaka, Japan",
+    "region": "Asia Pacific"
+  },
+  "KMG": {
+    "cca2": "CN",
+    "city": "Kunming",
+    "lat": 25.0410558,
+    "lon": 102.7201346,
+    "name": "Kunming, China",
+    "region": "Asia"
+  },
+  "KNU": {
+    "cca2": "IN",
+    "city": "Kanpur",
+    "lat": 26.399462,
+    "lon": 80.42695,
+    "name": "Kanpur, India",
+    "region": "Asia Pacific"
+  },
+  "KTM": {
+    "cca2": "NP",
+    "city": "Kathmandu",
+    "lat": 27.6966,
+    "lon": 85.3591,
+    "name": "Kathmandu, Nepal",
+    "region": "Asia Pacific"
+  },
+  "KUL": {
+    "cca2": "MY",
+    "city": "Kuala Lumpur",
+    "lat": 2.74558,
+    "lon": 101.709999,
+    "name": "Kuala Lumpur, Malaysia",
+    "region": "Asia Pacific"
+  },
+  "KWE": {
+    "cca2": "CN",
+    "city": "Guiyang",
+    "lat": 26.5878006,
+    "lon": 106.7086584,
+    "name": "Guiyang, China",
+    "region": "Asia"
+  },
+  "KWI": {
+    "cca2": "KW",
+    "city": "Kuwait City",
+    "lat": 29.226601,
+    "lon": 47.968899,
+    "name": "Kuwait City, Kuwait",
+    "region": "Middle East"
+  },
+  "LAD": {
+    "cca2": "AO",
+    "city": "Luanda",
+    "lat": -8.85837,
+    "lon": 13.2312,
+    "name": "Luanda, Angola",
+    "region": "Africa"
+  },
+  "LAS": {
+    "cca2": "US",
+    "city": "Las Vegas",
+    "lat": 36.080101,
+    "lon": -115.152,
+    "name": "Las Vegas, United States",
+    "region": "North America"
+  },
+  "LAX": {
+    "cca2": "US",
+    "city": "Los Angeles",
+    "lat": 33.942501,
+    "lon": -118.407997,
+    "name": "Los Angeles, United States",
+    "region": "North America"
+  },
+  "LCA": {
+    "cca2": "CY",
+    "city": "Larnarca",
+    "lat": 34.875099,
+    "lon": 33.624901,
+    "name": "Nicosia, Cyprus",
+    "region": "Europe"
+  },
+  "LED": {
+    "cca2": "RU",
+    "city": "St. Petersburg",
+    "lat": 59.800301,
+    "lon": 30.262501,
+    "name": "Saint Petersburg, Russia",
+    "region": "Europe"
+  },
+  "LHE": {
+    "cca2": "PK",
+    "city": "Lahore",
+    "lat": 31.521601,
+    "lon": 74.403603,
+    "name": "Lahore, Pakistan",
+    "region": "Asia Pacific"
+  },
+  "LHR": {
+    "cca2": "GB",
+    "city": "London",
+    "lat": 51.4706,
+    "lon": -0.461941,
+    "name": "London, United Kingdom",
+    "region": "Europe"
+  },
+  "LHW": {
+    "cca2": "CN",
+    "city": "Lanzhou",
+    "lat": 36.0571251,
+    "lon": 103.8229301,
+    "name": "Lanzhou, China",
+    "region": "Asia"
+  },
+  "LIM": {
+    "cca2": "PE",
+    "city": "Lima",
+    "lat": -12.0219,
+    "lon": -77.114304,
+    "name": "Lima, Peru",
+    "region": "South America"
+  },
+  "LIS": {
+    "cca2": "PT",
+    "city": "Lisbon",
+    "lat": 38.7813,
+    "lon": -9.13592,
+    "name": "Lisbon, Portugal",
+    "region": "Europe"
+  },
+  "LJU": {
+    "cca2": "SI",
+    "city": "Ljubljana",
+    "lat": 46.223701,
+    "lon": 14.4576,
+    "name": "Ljubljana, Slovenia",
+    "region": "Europe"
+  },
+  "LLK": {
+    "cca2": "AZ",
+    "city": "Lankaran",
+    "lat": 38.746399,
+    "lon": 48.818001,
+    "name": "Astara, Azerbaijan",
+    "region": "Middle East"
+  },
+  "LLW": {
+    "cca2": "MW",
+    "city": "Lilongwe",
+    "lat": -13.7894,
+    "lon": 33.780998,
+    "name": "Lilongwe, Malawi",
+    "region": "Africa"
+  },
+  "LOS": {
+    "cca2": "NG",
+    "city": "Lagos",
+    "lat": 6.57737,
+    "lon": 3.32116,
+    "name": "Lagos, Nigeria",
+    "region": "Africa"
+  },
+  "LPB": {
+    "cca2": "BO",
+    "city": "La Paz / El Alto",
+    "lat": -16.5133,
+    "lon": -68.192299,
+    "name": "La Paz, Bolivia",
+    "region": "South America"
+  },
+  "LUH": {
+    "cca2": "IN",
+    "city": "Ludhiana",
+    "lat": 30.8547,
+    "lon": 75.952599,
+    "name": "Ludhiana, India",
+    "region": "Asia Pacific"
+  },
+  "LUN": {
+    "cca2": "ZM",
+    "city": "Lusaka",
+    "lat": -15.3308,
+    "lon": 28.4526,
+    "name": "Lusaka, Zambia",
+    "region": "Africa"
+  },
+  "LUX": {
+    "cca2": "LU",
+    "city": "Luxembourg",
+    "lat": 49.626598,
+    "lon": 6.21152,
+    "name": "Luxembourg City, Luxembourg",
+    "region": "Europe"
+  },
+  "LYA": {
+    "cca2": "CN",
+    "city": "Luoyang",
+    "lat": 34.6718523,
+    "lon": 112.4252323,
+    "name": "Luoyang, China",
+    "region": "Asia"
+  },
+  "LYS": {
+    "cca2": "FR",
+    "city": "Lyon",
+    "lat": 45.726398,
+    "lon": 5.09083,
+    "name": "Lyon, France",
+    "region": "Europe"
+  },
+  "MAA": {
+    "cca2": "IN",
+    "city": "Chennai",
+    "lat": 12.990005,
+    "lon": 80.169296,
+    "name": "Chennai, India",
+    "region": "Asia Pacific"
+  },
+  "MAD": {
+    "cca2": "ES",
+    "city": "Madrid",
+    "lat": 40.4936,
+    "lon": -3.56676,
+    "name": "Madrid, Spain",
+    "region": "Europe"
+  },
+  "MAN": {
+    "cca2": "GB",
+    "city": "Manchester",
+    "lat": 53.353699,
+    "lon": -2.27495,
+    "name": "Manchester, United Kingdom",
+    "region": "Europe"
+  },
+  "MAO": {
+    "cca2": "BR",
+    "city": "Manaus",
+    "lat": -3.03861,
+    "lon": -60.049702,
+    "name": "Manaus, Brazil",
+    "region": "South America"
+  },
+  "MBA": {
+    "cca2": "KE",
+    "city": "Mombasa",
+    "lat": -4.03483,
+    "lon": 39.5942,
+    "name": "Mombasa, Kenya",
+    "region": "Africa"
+  },
+  "MCI": {
+    "cca2": "US",
+    "city": "Kansas City",
+    "lat": 39.2976,
+    "lon": -94.713898,
+    "name": "Kansas City, United States",
+    "region": "North America"
+  },
+  "MCT": {
+    "cca2": "OM",
+    "city": "Muscat",
+    "lat": 23.5933,
+    "lon": 58.284401,
+    "name": "Muscat, Oman",
+    "region": "Middle East"
+  },
+  "MDE": {
+    "cca2": "CO",
+    "city": "Rionegro",
+    "lat": 6.16454,
+    "lon": -75.4231,
+    "name": "Medelli\u0301n, Colombia",
+    "region": "South America"
+  },
+  "MEL": {
+    "cca2": "AU",
+    "city": "Melbourne",
+    "lat": -37.673302,
+    "lon": 144.843002,
+    "name": "Melbourne, Australia",
+    "region": "Oceania"
+  },
+  "MEM": {
+    "cca2": "US",
+    "city": "Memphis",
+    "lat": 35.0424,
+    "lon": -89.9767,
+    "name": "Memphis, United States",
+    "region": "North America"
+  },
+  "MEX": {
+    "cca2": "MX",
+    "city": "Mexico City",
+    "lat": 19.4363,
+    "lon": -99.072098,
+    "name": "Mexico City, Mexico",
+    "region": "North America"
+  },
+  "MFM": {
+    "cca2": "MO",
+    "city": "Taipa",
+    "lat": 22.149599,
+    "lon": 113.592003,
+    "name": "Macau",
+    "region": "Asia Pacific"
+  },
+  "MIA": {
+    "cca2": "US",
+    "city": "Miami",
+    "lat": 25.7932,
+    "lon": -80.290604,
+    "name": "Miami, United States",
+    "region": "North America"
+  },
+  "MLA": {
+    "cca2": "MT",
+    "city": "Luqa",
+    "lat": 35.857498,
+    "lon": 14.4775,
+    "name": "Valletta, Malta",
+    "region": "Europe"
+  },
+  "MLE": {
+    "cca2": "MV",
+    "city": "Male",
+    "lat": 4.19183,
+    "lon": 73.529099,
+    "name": "Male, Maldives",
+    "region": "Asia Pacific"
+  },
+  "MLG": {
+    "cca2": "ID",
+    "city": "Malang-Java Island",
+    "lat": -7.92656,
+    "lon": 112.714996,
+    "name": "Malang, Indonesia",
+    "region": "Asia Pacific"
+  },
+  "MNL": {
+    "cca2": "PH",
+    "city": "Manila",
+    "lat": 14.5086,
+    "lon": 121.019997,
+    "name": "Manila, Philippines",
+    "region": "Asia Pacific"
+  },
+  "MPM": {
+    "cca2": "MZ",
+    "city": "Maputo",
+    "lat": -25.920799,
+    "lon": 32.572601,
+    "name": "Maputo, Mozambique",
+    "region": "Africa"
+  },
+  "MRS": {
+    "cca2": "FR",
+    "city": "Marseille",
+    "lat": 43.439272,
+    "lon": 5.221424,
+    "name": "Marseille, France",
+    "region": "Europe"
+  },
+  "MRU": {
+    "cca2": "MU",
+    "city": "Port Louis",
+    "lat": -20.430201,
+    "lon": 57.683601,
+    "name": "Port Louis, Mauritius",
+    "region": "Africa"
+  },
+  "MSP": {
+    "cca2": "US",
+    "city": "Minneapolis",
+    "lat": 44.882,
+    "lon": -93.221802,
+    "name": "Minneapolis, United States",
+    "region": "North America"
+  },
+  "MSQ": {
+    "cca2": "BY",
+    "city": "Minsk",
+    "lat": 53.8825,
+    "lon": 28.030701,
+    "name": "Minsk, Belarus",
+    "region": "Europe"
+  },
+  "MUC": {
+    "cca2": "DE",
+    "city": "Munich",
+    "lat": 48.353802,
+    "lon": 11.7861,
+    "name": "Munich, Germany",
+    "region": "Europe"
+  },
+  "MXP": {
+    "cca2": "IT",
+    "city": "Milan",
+    "lat": 45.6306,
+    "lon": 8.72811,
+    "name": "Milan, Italy",
+    "region": "Europe"
+  },
+  "NAG": {
+    "cca2": "IN",
+    "city": "Naqpur",
+    "lat": 21.092199,
+    "lon": 79.047203,
+    "name": "Nagpur, India",
+    "region": "Asia Pacific"
+  },
+  "NBO": {
+    "cca2": "KE",
+    "city": "Nairobi",
+    "lat": -1.31924,
+    "lon": 36.927799,
+    "name": "Nairobi, Kenya",
+    "region": "Africa"
+  },
+  "NJF": {
+    "cca2": "IQ",
+    "city": "Najaf",
+    "lat": 31.989722,
+    "lon": 44.404167,
+    "name": "Najaf, Iraq",
+    "region": "Middle East"
+  },
+  "NOU": {
+    "cca2": "NC",
+    "city": "Noumea",
+    "lat": -22.014601,
+    "lon": 166.212997,
+    "name": "Noumea, New Caledonia",
+    "region": "Oceania"
+  },
+  "NQN": {
+    "cca2": "AR",
+    "city": "Neuquen",
+    "lat": -38.949001,
+    "lon": -68.155701,
+    "name": "Neuquen, Argentina",
+    "region": "South America"
+  },
+  "NQZ": {
+    "cca2": "KZ",
+    "city": "Astana",
+    "lat": 51.022202,
+    "lon": 71.466904,
+    "name": "Astana, Kazakhstan",
+    "region": "Asia Pacific"
+  },
+  "NRT": {
+    "cca2": "JP",
+    "city": "Tokyo",
+    "lat": 35.764702,
+    "lon": 140.386002,
+    "name": "Tokyo, Japan",
+    "region": "Asia Pacific"
+  },
+  "NVT": {
+    "cca2": "BR",
+    "city": "Navegantes",
+    "lat": -26.879999,
+    "lon": -48.651402,
+    "name": "Timbo, Brazil",
+    "region": "South America"
+  },
+  "OKA": {
+    "cca2": "JP",
+    "city": "Naha",
+    "lat": 26.195801,
+    "lon": 127.646004,
+    "name": "Naha, Japan",
+    "region": "Asia Pacific"
+  },
+  "OKC": {
+    "cca2": "US",
+    "city": "Oklahoma City",
+    "lat": 35.393101,
+    "lon": -97.6007,
+    "name": "Oklahoma City, United States",
+    "region": "North America"
+  },
+  "OMA": {
+    "cca2": "US",
+    "city": "Omaha",
+    "lat": 41.3032,
+    "lon": -95.894096,
+    "name": "Omaha, United States",
+    "region": "North America"
+  },
+  "ORD": {
+    "cca2": "US",
+    "city": "Chicago",
+    "lat": 41.9786,
+    "lon": -87.9048,
+    "name": "Chicago, United States",
+    "region": "North America"
+  },
+  "ORF": {
+    "cca2": "US",
+    "city": "Norfolk",
+    "lat": 36.8946,
+    "lon": -76.201202,
+    "name": "Norfolk, United States",
+    "region": "North America"
+  },
+  "ORN": {
+    "cca2": "DZ",
+    "city": "Oran",
+    "lat": 35.623901,
+    "lon": -0.621183,
+    "name": "Oran, Algeria",
+    "region": "Africa"
+  },
+  "OSL": {
+    "cca2": "NO",
+    "city": "Oslo",
+    "lat": 60.193901,
+    "lon": 11.1004,
+    "name": "Oslo, Norway",
+    "region": "Europe"
+  },
+  "OTP": {
+    "cca2": "RO",
+    "city": "Bucharest",
+    "lat": 44.572201,
+    "lon": 26.1022,
+    "name": "Bucharest, Romania",
+    "region": "Europe"
+  },
+  "OUA": {
+    "cca2": "BF",
+    "city": "Ouagadougou",
+    "lat": 12.3532,
+    "lon": -1.51242,
+    "name": "Ouagadougou, Burkina Faso",
+    "region": "Africa"
+  },
+  "PAT": {
+    "cca2": "IN",
+    "city": "Patna",
+    "lat": 25.591299,
+    "lon": 85.087997,
+    "name": "Patna, India",
+    "region": "Asia Pacific"
+  },
+  "PBH": {
+    "cca2": "BT",
+    "city": "Paro",
+    "lat": 27.4032,
+    "lon": 89.424599,
+    "name": "Thimphu, Bhutan",
+    "region": "Asia Pacific"
+  },
+  "PBM": {
+    "cca2": "SR",
+    "city": "Zandery",
+    "lat": 5.45283,
+    "lon": -55.187801,
+    "name": "Paramaribo, Suriname",
+    "region": "South America"
+  },
+  "PDX": {
+    "cca2": "US",
+    "city": "Portland",
+    "lat": 45.588699,
+    "lon": -122.598,
+    "name": "Portland, United States",
+    "region": "North America"
+  },
+  "PER": {
+    "cca2": "AU",
+    "city": "Perth",
+    "lat": -31.9403,
+    "lon": 115.967003,
+    "name": "Perth, Australia",
+    "region": "Oceania"
+  },
+  "PHL": {
+    "cca2": "US",
+    "city": "Philadelphia",
+    "lat": 39.871899,
+    "lon": -75.241096,
+    "name": "Philadelphia, United States",
+    "region": "North America"
+  },
+  "PHX": {
+    "cca2": "US",
+    "city": "Phoenix",
+    "lat": 33.434299,
+    "lon": -112.012001,
+    "name": "Phoenix, United States",
+    "region": "North America"
+  },
+  "PIT": {
+    "cca2": "US",
+    "city": "Pittsburgh",
+    "lat": 40.491501,
+    "lon": -80.232903,
+    "name": "Pittsburgh, United States",
+    "region": "North America"
+  },
+  "PKX": {
+    "cca2": "CN",
+    "city": "Beijing",
+    "lat": 39.9027484,
+    "lon": 116.4008194,
+    "name": "Beijing, China",
+    "region": "Asia"
+  },
+  "PMO": {
+    "cca2": "IT",
+    "city": "Palermo",
+    "lat": 38.175999,
+    "lon": 13.091,
+    "name": "Palermo, Italy",
+    "region": "Europe"
+  },
+  "PMW": {
+    "cca2": "BR",
+    "city": "Palmas",
+    "lat": -10.2915,
+    "lon": -48.356998,
+    "name": "Palmas, Brazil",
+    "region": "South America"
+  },
+  "PNH": {
+    "cca2": "KH",
+    "city": "Phnom Penh",
+    "lat": 11.5466,
+    "lon": 104.844002,
+    "name": "Phnom Penh, Cambodia",
+    "region": "Asia Pacific"
+  },
+  "PNQ": {
+    "cca2": "IN",
+    "city": "Pune",
+    "lat": 18.5821,
+    "lon": 73.919701,
+    "name": "Pune, India",
+    "region": "Asia Pacific"
+  },
+  "POA": {
+    "cca2": "BR",
+    "city": "Porto Alegre",
+    "lat": -29.9944,
+    "lon": -51.171398,
+    "name": "Porto Alegre, Brazil",
+    "region": "South America"
+  },
+  "POS": {
+    "cca2": "TT",
+    "city": "Port of Spain",
+    "lat": 10.5954,
+    "lon": -61.3372,
+    "name": "Port of Spain, Trinidad & Tobago",
+    "region": "South America"
+  },
+  "PPT": {
+    "cca2": "PF",
+    "city": "Papeete",
+    "lat": -17.553699,
+    "lon": -149.606995,
+    "name": "Tahiti, French Polynesia",
+    "region": "Oceania"
+  },
+  "PRG": {
+    "cca2": "CZ",
+    "city": "Prague",
+    "lat": 50.1008,
+    "lon": 14.26,
+    "name": "Prague, Czechia",
+    "region": "Europe"
+  },
+  "PRN": {
+    "cca2": "",
+    "city": "Prishtine ",
+    "lat": 42.6556521,
+    "lon": 21.1595847,
+    "name": "Prishtine , Kosovo",
+    "region": "Europe"
+  },
+  "PTY": {
+    "cca2": "PA",
+    "city": "Tocumen",
+    "lat": 9.07136,
+    "lon": -79.383499,
+    "name": "Panama City, Panama",
+    "region": "South America"
+  },
+  "QRO": {
+    "cca2": "MX",
+    "city": "Queretaro",
+    "lat": 20.6173,
+    "lon": -100.185997,
+    "name": "Queretaro, Mexico",
+    "region": "North America"
+  },
+  "QWJ": {
+    "cca2": "BR",
+    "city": "Americana",
+    "lat": -22.738,
+    "lon": -47.334,
+    "name": "Americana, Brazil",
+    "region": "South America"
+  },
+  "RAO": {
+    "cca2": "BR",
+    "city": "Ribeirao Preto",
+    "lat": -21.136389,
+    "lon": -47.776669,
+    "name": "Ribeirao Preto, Brazil",
+    "region": "South America"
+  },
+  "RDU": {
+    "cca2": "US",
+    "city": "Raleigh/Durham",
+    "lat": 35.877602,
+    "lon": -78.787498,
+    "name": "Durham, United States",
+    "region": "North America"
+  },
+  "REC": {
+    "cca2": "BR",
+    "city": "Recife",
+    "lat": -8.12649,
+    "lon": -34.923599,
+    "name": "Recife, Brazil",
+    "region": "South America"
+  },
+  "RIC": {
+    "cca2": "US",
+    "city": "Richmond",
+    "lat": 37.505199,
+    "lon": -77.319702,
+    "name": "Richmond, United States",
+    "region": "North America"
+  },
+  "RIX": {
+    "cca2": "LV",
+    "city": "Riga",
+    "lat": 56.923599,
+    "lon": 23.9711,
+    "name": "Riga, Latvia",
+    "region": "Europe"
+  },
+  "RUH": {
+    "cca2": "SA",
+    "city": "Riyadh",
+    "lat": 24.9576,
+    "lon": 46.698799,
+    "name": "Riyadh, Saudi Arabia",
+    "region": "Middle East"
+  },
+  "RUN": {
+    "cca2": "RE",
+    "city": "St Denis",
+    "lat": -20.8871,
+    "lon": 55.5103,
+    "name": "Saint-Denis, Re\u0301union",
+    "region": "Africa"
+  },
+  "SAN": {
+    "cca2": "US",
+    "city": "San Diego",
+    "lat": 32.733601,
+    "lon": -117.190002,
+    "name": "San Diego, United States",
+    "region": "North America"
+  },
+  "SAP": {
+    "cca2": "HN",
+    "city": "La Mesa",
+    "lat": 15.4526,
+    "lon": -87.923599,
+    "name": "San Pedro Sula, Honduras",
+    "region": "South America"
+  },
+  "SAT": {
+    "cca2": "US",
+    "city": "San Antonio",
+    "lat": 29.533701,
+    "lon": -98.469803,
+    "name": "San Antonio, United States",
+    "region": "North America"
+  },
+  "SCL": {
+    "cca2": "CL",
+    "city": "Santiago",
+    "lat": -33.393002,
+    "lon": -70.785797,
+    "name": "Santiago, Chile",
+    "region": "South America"
+  },
+  "SDQ": {
+    "cca2": "DO",
+    "city": "Santo Domingo",
+    "lat": 18.429701,
+    "lon": -69.6689,
+    "name": "Santo Domingo, Dominican Republic",
+    "region": "North America"
+  },
+  "SEA": {
+    "cca2": "US",
+    "city": "Seattle",
+    "lat": 47.449001,
+    "lon": -122.308998,
+    "name": "Seattle, United States",
+    "region": "North America"
+  },
+  "SFO": {
+    "cca2": "US",
+    "city": "San Francisco",
+    "lat": 37.618999,
+    "lon": -122.375,
+    "name": "San Francisco, United States",
+    "region": "North America"
+  },
+  "SGN": {
+    "cca2": "VN",
+    "city": "Ho Chi Minh City",
+    "lat": 10.8188,
+    "lon": 106.652,
+    "name": "Ho Chi Minh City, Vietnam",
+    "region": "Asia Pacific"
+  },
+  "SHA": {
+    "cca2": "CN",
+    "city": "Shanghai",
+    "lat": 31.2203102,
+    "lon": 121.4623931,
+    "name": "Shanghai, China",
+    "region": "Asia"
+  },
+  "SIN": {
+    "cca2": "SG",
+    "city": "Singapore",
+    "lat": 1.35019,
+    "lon": 103.994003,
+    "name": "Singapore, Singapore",
+    "region": "Asia Pacific"
+  },
+  "SJC": {
+    "cca2": "US",
+    "city": "San Jose",
+    "lat": 37.362598,
+    "lon": -121.929001,
+    "name": "San Jose, United States",
+    "region": "North America"
+  },
+  "SJK": {
+    "cca2": "BR",
+    "city": "Sao Jose Dos Campos",
+    "lat": -23.2292,
+    "lon": -45.8615,
+    "name": "Sa\u0303o Jose\u0301 dos Campos, Brazil",
+    "region": "South America"
+  },
+  "SJO": {
+    "cca2": "CR",
+    "city": "San Jose",
+    "lat": 9.99386,
+    "lon": -84.208801,
+    "name": "San Jose\u0301, Costa Rica",
+    "region": "South America"
+  },
+  "SJP": {
+    "cca2": "BR",
+    "city": "Sao Jose Do Rio Preto",
+    "lat": -20.816601,
+    "lon": -49.406502,
+    "name": "Sa\u0303o Jose\u0301 do Rio Preto, Brazil",
+    "region": "South America"
+  },
+  "SJU": {
+    "cca2": "PR",
+    "city": "San Juan",
+    "lat": 18.4394,
+    "lon": -66.001801,
+    "name": "San Juan, Puerto Rico",
+    "region": "North America"
+  },
+  "SJW": {
+    "cca2": "CN",
+    "city": "Hengshui",
+    "lat": 38.0428027,
+    "lon": 114.4954511,
+    "name": "Hengshui, China",
+    "region": "Asia"
+  },
+  "SKG": {
+    "cca2": "GR",
+    "city": "Thessaloniki",
+    "lat": 40.519699,
+    "lon": 22.9709,
+    "name": "Thessaloniki, Greece",
+    "region": "Europe"
+  },
+  "SKP": {
+    "cca2": "MK",
+    "city": "Skopje",
+    "lat": 41.961601,
+    "lon": 21.621401,
+    "name": "Skopje, Macedonia",
+    "region": "Europe"
+  },
+  "SLC": {
+    "cca2": "US",
+    "city": "Salt Lake City",
+    "lat": 40.788399,
+    "lon": -111.977997,
+    "name": "Salt Lake City, United States",
+    "region": "North America"
+  },
+  "SMF": {
+    "cca2": "US",
+    "city": "Sacramento",
+    "lat": 38.6954,
+    "lon": -121.591003,
+    "name": "Sacramento, United States",
+    "region": "North America"
+  },
+  "SOD": {
+    "cca2": "BR",
+    "city": "Sorocaba",
+    "lat": -23.478001,
+    "lon": -47.490002,
+    "name": "Sorocaba, Brazil",
+    "region": "South America"
+  },
+  "SOF": {
+    "cca2": "BG",
+    "city": "Sofia",
+    "lat": 42.696693,
+    "lon": 23.411436,
+    "name": "Sofia, Bulgaria",
+    "region": "Europe"
+  },
+  "SSA": {
+    "cca2": "BR",
+    "city": "Salvador",
+    "lat": -12.9655819,
+    "lon": -38.4727498,
+    "name": "Salvador, Brazil",
+    "region": "South America"
+  },
+  "STI": {
+    "cca2": "DO",
+    "city": "Santiago",
+    "lat": 19.406099,
+    "lon": -70.604698,
+    "name": "Santiago de los Caballeros, Dominican Republic",
+    "region": "North America"
+  },
+  "STL": {
+    "cca2": "US",
+    "city": "St Louis",
+    "lat": 38.748699,
+    "lon": -90.370003,
+    "name": "St. Louis, United States",
+    "region": "North America"
+  },
+  "STR": {
+    "cca2": "DE",
+    "city": "Stuttgart",
+    "lat": 48.689899,
+    "lon": 9.22196,
+    "name": "Stuttgart, Germany",
+    "region": "Europe"
+  },
+  "SUV": {
+    "cca2": "FJ",
+    "city": "Nausori",
+    "lat": -18.043301,
+    "lon": 178.559006,
+    "name": "Suva, Fiji",
+    "region": "Oceania"
+  },
+  "SYD": {
+    "cca2": "AU",
+    "city": "Sydney",
+    "lat": -33.946098,
+    "lon": 151.177002,
+    "name": "Sydney, Australia",
+    "region": "Oceania"
+  },
+  "SZX": {
+    "cca2": "CN",
+    "city": "Shenzhen",
+    "lat": 22.5454447,
+    "lon": 114.0528838,
+    "name": "Shenzhen, China",
+    "region": "Asia"
+  },
+  "TAO": {
+    "cca2": "CN",
+    "city": "Qingdao",
+    "lat": 36.086819,
+    "lon": 120.368838,
+    "name": "Qingdao, China",
+    "region": "Asia"
+  },
+  "TBS": {
+    "cca2": "GE",
+    "city": "Tbilisi",
+    "lat": 41.669201,
+    "lon": 44.9547,
+    "name": "Tbilisi, Georgia",
+    "region": "Europe"
+  },
+  "TEN": {
+    "cca2": "CN",
+    "city": "Tongren",
+    "lat": 27.7010841,
+    "lon": 109.1808593,
+    "name": "Tongren, China",
+    "region": "Asia"
+  },
+  "TEZ": {
+    "cca2": "IN",
+    "city": "Tezpur",
+    "lat": 26.709101,
+    "lon": 92.784698,
+    "name": "Nagaon, India",
+    "region": "Asia Pacific"
+  },
+  "TGU": {
+    "cca2": "HN",
+    "city": "Tegucigalpa",
+    "lat": 14.0609,
+    "lon": -87.217201,
+    "name": "Tegucigalpa, Honduras",
+    "region": "South America"
+  },
+  "TIA": {
+    "cca2": "AL",
+    "city": "Tirana",
+    "lat": 41.4147,
+    "lon": 19.7206,
+    "name": "Tirana, Albania",
+    "region": "Europe"
+  },
+  "TLH": {
+    "cca2": "US",
+    "city": "Tallahassee",
+    "lat": 30.3965,
+    "lon": -84.350304,
+    "name": "Tallahassee, United States",
+    "region": "North America"
+  },
+  "TLL": {
+    "cca2": "EE",
+    "city": "Tallinn",
+    "lat": 59.4133,
+    "lon": 24.8328,
+    "name": "Tallinn, Estonia",
+    "region": "Europe"
+  },
+  "TLV": {
+    "cca2": "IL",
+    "city": "Tel Aviv",
+    "lat": 32.011398,
+    "lon": 34.8867,
+    "name": "Tel Aviv, Israel",
+    "region": "Middle East"
+  },
+  "TNA": {
+    "cca2": "CN",
+    "city": "Jinan",
+    "lat": 36.6683333,
+    "lon": 116.9972222,
+    "name": "Jinan, China",
+    "region": "Asia"
+  },
+  "TNR": {
+    "cca2": "MG",
+    "city": "Antananarivo",
+    "lat": -18.7969,
+    "lon": 47.478802,
+    "name": "Antananarivo, Madagascar",
+    "region": "Africa"
+  },
+  "TPA": {
+    "cca2": "US",
+    "city": "Tampa",
+    "lat": 27.9755,
+    "lon": -82.533203,
+    "name": "Tampa, United States",
+    "region": "North America"
+  },
+  "TPE": {
+    "cca2": "TW",
+    "city": "Taipei",
+    "lat": 25.0777,
+    "lon": 121.233002,
+    "name": "Taipei",
+    "region": "Asia Pacific"
+  },
+  "TUN": {
+    "cca2": "TN",
+    "city": "Tunis",
+    "lat": 36.851002,
+    "lon": 10.2272,
+    "name": "Tunis, Tunisia",
+    "region": "Africa"
+  },
+  "TXL": {
+    "cca2": "DE",
+    "city": "Berlin",
+    "lat": 52.5597,
+    "lon": 13.2877,
+    "name": "Berlin, Germany",
+    "region": "Europe"
+  },
+  "TYN": {
+    "cca2": "CN",
+    "city": "Yangquan",
+    "lat": 37.869877,
+    "lon": 112.5447993,
+    "name": "Yangquan, China",
+    "region": "Asia"
+  },
+  "UDI": {
+    "cca2": "BR",
+    "city": "Uberlandia",
+    "lat": -18.883612,
+    "lon": -48.225277,
+    "name": "Uberlandia, Brazil",
+    "region": "South America"
+  },
+  "UDR": {
+    "cca2": "IN",
+    "city": "Udaipur",
+    "lat": 24.617701,
+    "lon": 73.896103,
+    "name": "Udaipur, India",
+    "region": "Asia Pacific"
+  },
+  "UIO": {
+    "cca2": "EC",
+    "city": "Quito",
+    "lat": -0.129167,
+    "lon": -78.3575,
+    "name": "Quito, Ecuador",
+    "region": "South America"
+  },
+  "ULN": {
+    "cca2": "MN",
+    "city": "Ulan Bator",
+    "lat": 47.843102,
+    "lon": 106.766998,
+    "name": "Ulaanbaatar, Mongolia",
+    "region": "Asia Pacific"
+  },
+  "URT": {
+    "cca2": "TH",
+    "city": "Surat Thani",
+    "lat": 9.1326,
+    "lon": 99.135597,
+    "name": "Surat Thani, Thailand",
+    "region": "Asia Pacific"
+  },
+  "VCP": {
+    "cca2": "BR",
+    "city": "Campinas",
+    "lat": -23.007401,
+    "lon": -47.134499,
+    "name": "Campinas, Brazil",
+    "region": "South America"
+  },
+  "VIE": {
+    "cca2": "AT",
+    "city": "Vienna",
+    "lat": 48.110298,
+    "lon": 16.5697,
+    "name": "Vienna, Austria",
+    "region": "Europe"
+  },
+  "VIX": {
+    "cca2": "BR",
+    "city": "Vitoria",
+    "lat": -20.258057,
+    "lon": -40.286388,
+    "name": "Vitoria, Brazil",
+    "region": "South America"
+  },
+  "VNO": {
+    "cca2": "LT",
+    "city": "Vilnius",
+    "lat": 54.634102,
+    "lon": 25.285801,
+    "name": "Vilnius, Lithuania",
+    "region": "Europe"
+  },
+  "VTE": {
+    "cca2": "LA",
+    "city": "Vientiane",
+    "lat": 17.9883,
+    "lon": 102.563004,
+    "name": "Vientiane, Laos",
+    "region": "Asia Pacific"
+  },
+  "WAW": {
+    "cca2": "PL",
+    "city": "Warsaw",
+    "lat": 52.165699,
+    "lon": 20.9671,
+    "name": "Warsaw, Poland",
+    "region": "Europe"
+  },
+  "WDH": {
+    "cca2": "NA",
+    "city": "Windhoek",
+    "lat": -22.4799,
+    "lon": 17.4709,
+    "name": "Windhoek, Namibia",
+    "region": "Africa"
+  },
+  "WLG": {
+    "cca2": "NZ",
+    "city": "Wellington",
+    "lat": -41.327202,
+    "lon": 174.804993,
+    "name": "Wellington, New Zealand",
+    "region": "Oceania"
+  },
+  "WRO": {
+    "cca2": "PL",
+    "city": "Wroclaw",
+    "lat": 51.102699,
+    "lon": 16.885799,
+    "name": "Wroclaw, Poland",
+    "region": "Europe"
+  },
+  "WUH": {
+    "cca2": "CN",
+    "city": "Wuhan",
+    "lat": 30.5955031,
+    "lon": 114.3003787,
+    "name": "Wuhan, China",
+    "region": "Asia"
+  },
+  "XAP": {
+    "cca2": "BR",
+    "city": "Chapeco",
+    "lat": -27.134199,
+    "lon": -52.656601,
+    "name": "Chapeco, Brazil",
+    "region": "South America"
+  },
+  "XFN": {
+    "cca2": "CN",
+    "city": "Xiangyang",
+    "lat": 32.0172644,
+    "lon": 112.1494722,
+    "name": "Xiangyang, China",
+    "region": "Asia"
+  },
+  "XIY": {
+    "cca2": "CN",
+    "city": "Baoji",
+    "lat": 34.3424946,
+    "lon": 108.9349811,
+    "name": "Baoji, China",
+    "region": "Asia"
+  },
+  "XNH": {
+    "cca2": "IQ",
+    "city": "Nasiriyah",
+    "lat": 30.935801,
+    "lon": 46.090099,
+    "name": "Nasiriyah, Iraq",
+    "region": "Middle East"
+  },
+  "YHZ": {
+    "cca2": "CA",
+    "city": "Halifax",
+    "lat": 44.880798,
+    "lon": -63.508598,
+    "name": "Halifax, Canada",
+    "region": "North America"
+  },
+  "YUL": {
+    "cca2": "CA",
+    "city": "Montreal",
+    "lat": 45.4706,
+    "lon": -73.740799,
+    "name": "Montre\u0301al, Canada",
+    "region": "North America"
+  },
+  "YVR": {
+    "cca2": "CA",
+    "city": "Vancouver",
+    "lat": 49.193901,
+    "lon": -123.183998,
+    "name": "Vancouver, Canada",
+    "region": "North America"
+  },
+  "YWG": {
+    "cca2": "CA",
+    "city": "Winnipeg",
+    "lat": 49.91,
+    "lon": -97.239899,
+    "name": "Winnipeg, Canada",
+    "region": "North America"
+  },
+  "YXE": {
+    "cca2": "CA",
+    "city": "Saskatoon",
+    "lat": 52.170799,
+    "lon": -106.699997,
+    "name": "Saskatoon, Canada",
+    "region": "North America"
+  },
+  "YYC": {
+    "cca2": "CA",
+    "city": "Calgary",
+    "lat": 51.113899,
+    "lon": -114.019997,
+    "name": "Calgary, Canada",
+    "region": "North America"
+  },
+  "YYZ": {
+    "cca2": "CA",
+    "city": "Toronto",
+    "lat": 43.6772,
+    "lon": -79.6306,
+    "name": "Toronto, Canada",
+    "region": "North America"
+  },
+  "ZAG": {
+    "cca2": "HR",
+    "city": "Zagreb",
+    "lat": 45.742901,
+    "lon": 16.0688,
+    "name": "Zagreb, Croatia",
+    "region": "Europe"
+  },
+  "ZDM": {
+    "cca2": "PS",
+    "city": "Ramallah",
+    "lat": 32.2719,
+    "lon": 35.0194,
+    "name": "Ramallah",
+    "region": "Middle East"
+  },
+  "ZRH": {
+    "cca2": "CH",
+    "city": "Zurich",
+    "lat": 47.464699,
+    "lon": 8.54917,
+    "name": "Zurich, Switzerland",
+    "region": "Europe"
+  }
+}

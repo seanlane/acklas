@@ -1,0 +1,81 @@
+.faction-mark {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  border: 2px solid var(--fm-stroke);
+  background: var(--paper);
+  vertical-align: -3px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.faction-mark--sm {
+  width: 16px;
+  height: 14px;
+  margin-right: 6px;
+}
+
+.faction-mark--md {
+  width: 24px;
+  height: 18px;
+  margin-right: 7px;
+}
+
+.faction-mark--lg {
+  width: 36px;
+  height: 28px;
+  margin-right: 8px;
+  border-width: 3px;
+}
+
+/* Faction page brand mark — hatch + monogram should read at a glance. */
+.faction-mark--xl {
+  width: 56px;
+  height: 40px;
+  margin-right: 12px;
+  border-width: 3px;
+}
+
+.faction-mark__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.faction-mark__mono {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-data);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--fm-ink);
+  background: var(--fm-fill);
+  border: 1px solid var(--ink);
+  padding: 1px 2px;
+  pointer-events: none;
+}
+
+.faction-mark--md .faction-mark__mono {
+  font-size: 10px;
+  padding: 2px 3px;
+}
+
+.faction-mark--lg .faction-mark__mono {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  padding: 3px 4px;
+  border-width: 1.5px;
+}
+
+.faction-mark--xl .faction-mark__mono {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  padding: 4px 6px;
+  border-width: 2px;
+}

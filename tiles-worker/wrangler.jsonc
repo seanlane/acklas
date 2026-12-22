@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tiles",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-09",
+  "observability": {
+    "enabled": true
+  },
+  // Cache only works on a zone we own. Attach after `wrangler login`.
+  "routes": [
+    { "pattern": "t.acklas.com", "custom_domain": true }
+  ],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://acklas.com,https://www.acklas.com,https://dev.acklas.com,https://staging.acklas.pages.dev,http://localhost:5173,*",
+    "CACHE_CONTROL": "public, max-age=2592000, immutable",
+    "PUBLIC_HOSTNAME": "t.acklas.com"
+  },
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "tiles"
+    }
+  ]
+}

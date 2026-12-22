@@ -1,0 +1,18 @@
+# Litestream config for Dallas. Replicas go to the private R2 bucket only.
+# Credentials and endpoint come from /etc/api/litestream.env (sourced by watchdog).
+# Do not point replicas at state or tiles — those serve objects by key.
+dbs:
+  - path: /var/lib/api/prod.db
+    replica:
+      type: s3
+      bucket: ${LITESTREAM_BUCKET}
+      path: prod
+      endpoint: ${R2_ENDPOINT}
+      region: auto
+  - path: /var/lib/api/staging.db
+    replica:
+      type: s3
+      bucket: ${LITESTREAM_BUCKET}
+      path: staging
+      endpoint: ${R2_ENDPOINT}
+      region: auto

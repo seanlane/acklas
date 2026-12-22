@@ -1,0 +1,84 @@
+#:schema node_modules/wrangler/config-schema.json
+compatibility_date = "2025-09-06"
+name = "claim-worker"
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+# ----------------------
+# DEV ENVIRONMENT
+# ----------------------
+[env.dev]
+main = "src/index.ts"
+# Custom domain for w.*; zone route for apex /claim* (same worker script).
+routes = [
+  { pattern = "w.dev.example.com", custom_domain = true },
+  { pattern = "dev.example.com/claim*", zone_name = "example.com" },
+]
+
+[env.dev.vars]
+ENVIRONMENT = "dev"
+NAME_MAX_LEN = 40
+# Public CDN for unified-state.json (badge / ics / rss / card). Never the scorer.
+SNAPSHOT_BASE_URL = "https://s.dev.example.com"
+CLOUDFLARE_ACCOUNT_ID = "01234567890123456789012345678901"
+
+[[env.dev.queues.producers]]
+binding = "QUEUE"
+queue = "my-queue-name-dev"
+
+[[env.dev.ratelimits]]
+name = "APP_WORKER_NAME_LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 10 }
+
+[[env.dev.ratelimits]]
+name = "APP_WORKER_IP_LIMITER"
+namespace_id = "1002"
+simple = { limit = 20, period = 10 }
+
+# Cross-script FeedHub (feed-worker). Notify is best-effort after accept.
+[[env.dev.durable_objects.bindings]]
+name = "FEED_HUB"
+class_name = "FeedHub"
+script_name = "feed-staging"
+
+# ----------------------
+# PROD ENVIRONMENT
+# ----------------------
+[env.prod]
+main = "src/index.ts"
+routes = [
+  { pattern = "w.example.com", custom_domain = true },
+  { pattern = "example.com/claim*", zone_name = "example.com" },
+]
+
+[env.prod.vars]
+ENVIRONMENT = "prod"
+NAME_MAX_LEN = 40
+SNAPSHOT_BASE_URL = "https://s.example.com"
+CLOUDFLARE_ACCOUNT_ID = "01234567890123456789012345678901"
+
+[[env.prod.queues.producers]]
+binding = "QUEUE"
+queue = "my-queue-name-prod"
+
+[[env.prod.ratelimits]]
+name = "APP_WORKER_NAME_LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 10 }
+
+[[env.prod.ratelimits]]
+name = "APP_WORKER_IP_LIMITER"
+namespace_id = "1002"
+simple = { limit = 20, period = 10 }
+
+# Cross-script FeedHub (feed-worker). Notify is best-effort after accept.
+[[env.prod.durable_objects.bindings]]
+name = "FEED_HUB"
+class_name = "FeedHub"
+script_name = "feed-prod"

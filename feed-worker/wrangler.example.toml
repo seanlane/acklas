@@ -1,0 +1,53 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "feed"
+main = "src/index.ts"
+compatibility_date = "2025-09-06"
+
+[observability]
+enabled = true
+
+[[durable_objects.bindings]]
+name = "FEED_HUB"
+class_name = "FeedHub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["FeedHub"]
+
+# ----------------------
+# STAGING
+# ----------------------
+[env.staging]
+name = "feed-staging"
+main = "src/index.ts"
+workers_dev = false
+routes = [
+  { pattern = "feed.dev.acklas.com", custom_domain = true },
+]
+
+[env.staging.vars]
+ENVIRONMENT = "staging"
+# Set FEED_PUBLISH_TOKEN via `wrangler secret put FEED_PUBLISH_TOKEN --env staging`
+
+[[env.staging.durable_objects.bindings]]
+name = "FEED_HUB"
+class_name = "FeedHub"
+
+# ----------------------
+# PROD
+# ----------------------
+[env.prod]
+name = "feed-prod"
+main = "src/index.ts"
+workers_dev = false
+routes = [
+  { pattern = "feed.acklas.com", custom_domain = true },
+]
+
+[env.prod.vars]
+ENVIRONMENT = "prod"
+# Set FEED_PUBLISH_TOKEN via `wrangler secret put FEED_PUBLISH_TOKEN --env prod`
+
+[[env.prod.durable_objects.bindings]]
+name = "FEED_HUB"
+class_name = "FeedHub"

@@ -1,0 +1,2000 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-15T18:47:26Z",
+  "area_method": "geopandas_epsg6933",
+  "geopolars_status": "ModuleNotFoundError: No module named 'geopolars'",
+  "by_id": {
+    "AD": {
+      "ttype": "country",
+      "area_km2": 468.7,
+      "population": 80856,
+      "languages": "Catalan",
+      "flag_url": "https://flagcdn.com/w40/ad.png",
+      "primary_name": "Andorra"
+    },
+    "AE": {
+      "ttype": "country",
+      "area_km2": 105129.4,
+      "population": 10483751,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/ae.png",
+      "primary_name": "الإمارات العربية المتحدة"
+    },
+    "AF": {
+      "ttype": "country",
+      "area_km2": 641753.0,
+      "population": 41454761,
+      "languages": "Dari, Pashto, Turkmen",
+      "flag_url": "https://flagcdn.com/w40/af.png",
+      "primary_name": "افغانستان"
+    },
+    "AG": {
+      "ttype": "country",
+      "area_km2": 10216.3,
+      "population": 93316,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/ag.png",
+      "primary_name": "Antigua and Barbuda"
+    },
+    "AI": {
+      "ttype": "country",
+      "area_km2": 4378.4,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/ai.png",
+      "primary_name": "Anguilla"
+    },
+    "AL": {
+      "ttype": "country",
+      "area_km2": 34971.4,
+      "population": 2411658,
+      "languages": "Albanian",
+      "flag_url": "https://flagcdn.com/w40/al.png",
+      "primary_name": "Shqipëria"
+    },
+    "AM": {
+      "ttype": "country",
+      "area_km2": 29778.2,
+      "population": 2964300,
+      "languages": "Armenian",
+      "flag_url": "https://flagcdn.com/w40/am.png",
+      "primary_name": "Հայաստան"
+    },
+    "AO": {
+      "ttype": "country",
+      "area_km2": 1282771.8,
+      "population": 36749906,
+      "languages": "Portuguese",
+      "flag_url": "https://flagcdn.com/w40/ao.png",
+      "primary_name": "Angola"
+    },
+    "AR": {
+      "ttype": "country",
+      "area_km2": 2926141.7,
+      "population": 45538401,
+      "languages": "Guaraní, Spanish",
+      "flag_url": "https://flagcdn.com/w40/ar.png",
+      "primary_name": "Argentina"
+    },
+    "AS": {
+      "ttype": "country",
+      "area_km2": 1484.3,
+      "population": 47521,
+      "languages": "English, Samoan",
+      "flag_url": "https://flagcdn.com/w40/as.png",
+      "primary_name": "American Samoa"
+    },
+    "AT": {
+      "ttype": "country",
+      "area_km2": 83954.5,
+      "population": 9131761,
+      "languages": "Austro-Bavarian German",
+      "flag_url": "https://flagcdn.com/w40/at.png",
+      "primary_name": "Österreich"
+    },
+    "AU": {
+      "ttype": "country",
+      "area_km2": 8599533.7,
+      "population": 26659922,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/au.png",
+      "primary_name": "Australia"
+    },
+    "AW": {
+      "ttype": "country",
+      "area_km2": 2928.3,
+      "population": 107359,
+      "languages": "Dutch, Papiamento",
+      "flag_url": "https://flagcdn.com/w40/aw.png",
+      "primary_name": "Aruba"
+    },
+    "AX": {
+      "ttype": "country",
+      "area_km2": 13342.8,
+      "population": null,
+      "languages": "Swedish",
+      "flag_url": "https://flagcdn.com/w40/ax.png",
+      "primary_name": "Åland"
+    },
+    "AZ": {
+      "ttype": "country",
+      "area_km2": 104345.3,
+      "population": 10153958,
+      "languages": "Azerbaijani, Russian",
+      "flag_url": "https://flagcdn.com/w40/az.png",
+      "primary_name": "Azərbaycan"
+    },
+    "BA": {
+      "ttype": "country",
+      "area_km2": 51228.9,
+      "population": 3185073,
+      "languages": "Bosnian, Croatian, Serbian",
+      "flag_url": "https://flagcdn.com/w40/ba.png",
+      "primary_name": "Bosna i Hercegovina / Босна и Херцеговина"
+    },
+    "BB": {
+      "ttype": "country",
+      "area_km2": 3951.0,
+      "population": 282336,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/bb.png",
+      "primary_name": "Barbados"
+    },
+    "BD": {
+      "ttype": "country",
+      "area_km2": 167412.5,
+      "population": 171466990,
+      "languages": "Bengali",
+      "flag_url": "https://flagcdn.com/w40/bd.png",
+      "primary_name": "বাংলাদেশ"
+    },
+    "BE": {
+      "ttype": "country",
+      "area_km2": 32101.8,
+      "population": 11779946,
+      "languages": "Dutch, French, German",
+      "flag_url": "https://flagcdn.com/w40/be.png",
+      "primary_name": "België / Belgique / Belgien"
+    },
+    "BF": {
+      "ttype": "country",
+      "area_km2": 273400.7,
+      "population": 23025776,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/bf.png",
+      "primary_name": "Burkina Faso"
+    },
+    "BG": {
+      "ttype": "country",
+      "area_km2": 117335.6,
+      "population": 6446596,
+      "languages": "Bulgarian",
+      "flag_url": "https://flagcdn.com/w40/bg.png",
+      "primary_name": "България"
+    },
+    "BH": {
+      "ttype": "country",
+      "area_km2": 5803.6,
+      "population": 1577059,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/bh.png",
+      "primary_name": "البحرين"
+    },
+    "BI": {
+      "ttype": "country",
+      "area_km2": 26757.1,
+      "population": 13689450,
+      "languages": "French, Kirundi",
+      "flag_url": "https://flagcdn.com/w40/bi.png",
+      "primary_name": "Burundi"
+    },
+    "BJ": {
+      "ttype": "country",
+      "area_km2": 117904.9,
+      "population": 14111034,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/bj.png",
+      "primary_name": "Bénin"
+    },
+    "BL": {
+      "ttype": "country",
+      "area_km2": 1814.0,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/bl.png",
+      "primary_name": "Saint-Barthélemy"
+    },
+    "BM": {
+      "ttype": "country",
+      "area_km2": 2982.2,
+      "population": 64698,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/bm.png",
+      "primary_name": "Bermuda"
+    },
+    "BN": {
+      "ttype": "country",
+      "area_km2": 8884.7,
+      "population": 458949,
+      "languages": "Malay",
+      "flag_url": "https://flagcdn.com/w40/bn.png",
+      "primary_name": "Brunei بروني"
+    },
+    "BO": {
+      "ttype": "country",
+      "area_km2": 1083680.6,
+      "population": 12244159,
+      "languages": "Aymara, Guaraní, Quechua, Spanish",
+      "flag_url": "https://flagcdn.com/w40/bo.png",
+      "primary_name": "Bolivia"
+    },
+    "BQ": {
+      "ttype": "country",
+      "area_km2": 3743.8,
+      "population": null,
+      "languages": "Dutch, English, Papiamento",
+      "flag_url": "https://flagcdn.com/w40/bq.png",
+      "primary_name": "Bonaire"
+    },
+    "BR": {
+      "ttype": "country",
+      "area_km2": 8738280.8,
+      "population": 211140729,
+      "languages": "Portuguese",
+      "flag_url": "https://flagcdn.com/w40/br.png",
+      "primary_name": "Brasil"
+    },
+    "BS": {
+      "ttype": "country",
+      "area_km2": 301684.7,
+      "population": 399440,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/bs.png",
+      "primary_name": "The Bahamas"
+    },
+    "BT": {
+      "ttype": "country",
+      "area_km2": 37931.7,
+      "population": 786385,
+      "languages": "Dzongkha",
+      "flag_url": "https://flagcdn.com/w40/bt.png",
+      "primary_name": "འབྲུག་ཡུལ།"
+    },
+    "BV": {
+      "ttype": "country",
+      "area_km2": 2258.2,
+      "population": null,
+      "languages": "Norwegian",
+      "flag_url": "https://flagcdn.com/w40/bv.png",
+      "primary_name": "Bouvetøya"
+    },
+    "BW": {
+      "ttype": "country",
+      "area_km2": 578167.0,
+      "population": 2480244,
+      "languages": "English, Tswana",
+      "flag_url": "https://flagcdn.com/w40/bw.png",
+      "primary_name": "Botswana"
+    },
+    "BY": {
+      "ttype": "country",
+      "area_km2": 207591.7,
+      "population": 9178298,
+      "languages": "Belarusian, Russian",
+      "flag_url": "https://flagcdn.com/w40/by.png",
+      "primary_name": "Беларусь"
+    },
+    "BZ": {
+      "ttype": "country",
+      "area_km2": 41656.2,
+      "population": 411106,
+      "languages": "Belizean Creole, English, Spanish",
+      "flag_url": "https://flagcdn.com/w40/bz.png",
+      "primary_name": "Belize"
+    },
+    "CA": {
+      "ttype": "country",
+      "area_km2": 12822183.5,
+      "population": 40049088,
+      "languages": "English, French",
+      "flag_url": "https://flagcdn.com/w40/ca.png",
+      "primary_name": "Canada"
+    },
+    "CC": {
+      "ttype": "country",
+      "area_km2": 3856.0,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/cc.png",
+      "primary_name": "Cocos (Keeling) Islands"
+    },
+    "CD": {
+      "ttype": "country",
+      "area_km2": 2330618.4,
+      "population": 105789731,
+      "languages": "French, Kikongo, Lingala, Swahili, Tshiluba",
+      "flag_url": "https://flagcdn.com/w40/cd.png",
+      "primary_name": "République démocratique du Congo"
+    },
+    "CF": {
+      "ttype": "country",
+      "area_km2": 618611.4,
+      "population": 5152421,
+      "languages": "French, Sango",
+      "flag_url": "https://flagcdn.com/w40/cf.png",
+      "primary_name": "Ködörösêse tî Bêafrîka / République centrafricaine"
+    },
+    "CG": {
+      "ttype": "country",
+      "area_km2": 346126.2,
+      "population": 6182885,
+      "languages": "French, Kikongo, Lingala",
+      "flag_url": "https://flagcdn.com/w40/cg.png",
+      "primary_name": "Congo"
+    },
+    "CH": {
+      "ttype": "country",
+      "area_km2": 41279.2,
+      "population": 8888822,
+      "languages": "French, Italian, Romansh, Swiss German",
+      "flag_url": "https://flagcdn.com/w40/ch.png",
+      "primary_name": "Schweiz/Suisse/Svizzera/Svizra"
+    },
+    "CI": {
+      "ttype": "country",
+      "area_km2": 332954.9,
+      "population": 31165654,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/ci.png",
+      "primary_name": "Côte d’Ivoire"
+    },
+    "CK": {
+      "ttype": "country",
+      "area_km2": 32145.9,
+      "population": null,
+      "languages": "Cook Islands Māori, English",
+      "flag_url": "https://flagcdn.com/w40/ck.png",
+      "primary_name": "Cook Islands"
+    },
+    "CL": {
+      "ttype": "country",
+      "area_km2": 1019106.4,
+      "population": 19658835,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/cl.png",
+      "primary_name": "Chile"
+    },
+    "CM": {
+      "ttype": "country",
+      "area_km2": 473762.4,
+      "population": 28372687,
+      "languages": "English, French",
+      "flag_url": "https://flagcdn.com/w40/cm.png",
+      "primary_name": "Cameroun"
+    },
+    "CN": {
+      "ttype": "country",
+      "area_km2": 9725495.9,
+      "population": 1410710000,
+      "languages": "Chinese",
+      "flag_url": "https://flagcdn.com/w40/cn.png",
+      "primary_name": "中国"
+    },
+    "CO": {
+      "ttype": "country",
+      "area_km2": 1232484.9,
+      "population": 52321152,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/co.png",
+      "primary_name": "Colombia"
+    },
+    "CP": {
+      "ttype": "country",
+      "area_km2": 1808.8,
+      "population": null,
+      "languages": NaN,
+      "flag_url": NaN,
+      "primary_name": "Île de Clipperton"
+    },
+    "CR": {
+      "ttype": "country",
+      "area_km2": 80540.2,
+      "population": 5105525,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/cr.png",
+      "primary_name": "Costa Rica"
+    },
+    "CU": {
+      "ttype": "country",
+      "area_km2": 232754.6,
+      "population": 11019931,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/cu.png",
+      "primary_name": "Cuba"
+    },
+    "CV": {
+      "ttype": "country",
+      "area_km2": 63581.2,
+      "population": 522331,
+      "languages": "Portuguese",
+      "flag_url": "https://flagcdn.com/w40/cv.png",
+      "primary_name": "Cabo Verde"
+    },
+    "CW": {
+      "ttype": "country",
+      "area_km2": 5392.2,
+      "population": 154654,
+      "languages": "Dutch, English, Papiamento",
+      "flag_url": "https://flagcdn.com/w40/cw.png",
+      "primary_name": "Curaçao"
+    },
+    "CX": {
+      "ttype": "country",
+      "area_km2": 3075.8,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/cx.png",
+      "primary_name": "Christmas Island"
+    },
+    "CY": {
+      "ttype": "country",
+      "area_km2": 23489.1,
+      "population": 1344976,
+      "languages": "Greek, Turkish",
+      "flag_url": "https://flagcdn.com/w40/cy.png",
+      "primary_name": "Κύπρος - Kıbrıs"
+    },
+    "CZ": {
+      "ttype": "country",
+      "area_km2": 78870.5,
+      "population": 10864042,
+      "languages": "Czech, Slovak",
+      "flag_url": "https://flagcdn.com/w40/cz.png",
+      "primary_name": "Česko"
+    },
+    "DE": {
+      "ttype": "country",
+      "area_km2": 381430.0,
+      "population": 83287273,
+      "languages": "German",
+      "flag_url": "https://flagcdn.com/w40/de.png",
+      "primary_name": "Deutschland"
+    },
+    "DJ": {
+      "ttype": "country",
+      "area_km2": 26608.3,
+      "population": 1152944,
+      "languages": "Arabic, French",
+      "flag_url": "https://flagcdn.com/w40/dj.png",
+      "primary_name": "Djibouti جيبوتي"
+    },
+    "DK": {
+      "ttype": "country",
+      "area_km2": 86981.1,
+      "population": 5946952,
+      "languages": "Danish",
+      "flag_url": "https://flagcdn.com/w40/dk.png",
+      "primary_name": "Danmark"
+    },
+    "DM": {
+      "ttype": "country",
+      "area_km2": 4577.7,
+      "population": 66510,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/dm.png",
+      "primary_name": "Dominica"
+    },
+    "DO": {
+      "ttype": "country",
+      "area_km2": 122551.3,
+      "population": 11331265,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/do.png",
+      "primary_name": "República Dominicana"
+    },
+    "DZ": {
+      "ttype": "country",
+      "area_km2": 2338206.6,
+      "population": 46164219,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/dz.png",
+      "primary_name": "ⵍⵣⵣⴰⵢⴻⵔ الجزائر"
+    },
+    "EC": {
+      "ttype": "country",
+      "area_km2": 364042.9,
+      "population": 17980083,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/ec.png",
+      "primary_name": "Ecuador"
+    },
+    "EE": {
+      "ttype": "country",
+      "area_km2": 70464.8,
+      "population": 1370286,
+      "languages": "Estonian",
+      "flag_url": "https://flagcdn.com/w40/ee.png",
+      "primary_name": "Eesti"
+    },
+    "EG": {
+      "ttype": "country",
+      "area_km2": 1070693.8,
+      "population": 114535772,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/eg.png",
+      "primary_name": "مصر"
+    },
+    "ER": {
+      "ttype": "country",
+      "area_km2": 159997.8,
+      "population": 3470390,
+      "languages": "Arabic, English, Tigrinya",
+      "flag_url": "https://flagcdn.com/w40/er.png",
+      "primary_name": "ኤርትራ Eritrea إرتريا"
+    },
+    "ES": {
+      "ttype": "country",
+      "area_km2": 627291.6,
+      "population": 48352528,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/es.png",
+      "primary_name": "España"
+    },
+    "ET": {
+      "ttype": "country",
+      "area_km2": 1127156.4,
+      "population": 128691692,
+      "languages": "Amharic",
+      "flag_url": "https://flagcdn.com/w40/et.png",
+      "primary_name": "ኢትዮጵያ"
+    },
+    "FI": {
+      "ttype": "country",
+      "area_km2": 377754.9,
+      "population": 5583911,
+      "languages": "Finnish, Swedish",
+      "flag_url": "https://flagcdn.com/w40/fi.png",
+      "primary_name": "Suomi / Finland"
+    },
+    "FJ": {
+      "ttype": "country",
+      "area_km2": 214018.9,
+      "population": 924145,
+      "languages": "English, Fiji Hindi, Fijian",
+      "flag_url": "https://flagcdn.com/w40/fj.png",
+      "primary_name": "Viti"
+    },
+    "FK": {
+      "ttype": "country",
+      "area_km2": 46584.1,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/fk.png",
+      "primary_name": "Falkland Islands (Malvinas)"
+    },
+    "FM": {
+      "ttype": "country",
+      "area_km2": 101292.3,
+      "population": 112630,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/fm.png",
+      "primary_name": "Micronesia"
+    },
+    "FO": {
+      "ttype": "country",
+      "area_km2": 12967.3,
+      "population": 54398,
+      "languages": "Danish, Faroese",
+      "flag_url": "https://flagcdn.com/w40/fo.png",
+      "primary_name": "Føroyar"
+    },
+    "FR": {
+      "ttype": "country",
+      "area_km2": 623137.5,
+      "population": 68372286,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/fr.png",
+      "primary_name": "France"
+    },
+    "GA": {
+      "ttype": "country",
+      "area_km2": 283576.3,
+      "population": 2484789,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/ga.png",
+      "primary_name": "Gabon"
+    },
+    "GB": {
+      "ttype": "country",
+      "area_km2": 404443.1,
+      "population": 68526000,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gb.png",
+      "primary_name": "United Kingdom"
+    },
+    "GD": {
+      "ttype": "country",
+      "area_km2": 4984.1,
+      "population": 117081,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gd.png",
+      "primary_name": "Grenada"
+    },
+    "GE": {
+      "ttype": "country",
+      "area_km2": 75746.3,
+      "population": 3715483,
+      "languages": "Georgian",
+      "flag_url": "https://flagcdn.com/w40/ge.png",
+      "primary_name": "საქართველო"
+    },
+    "GF": {
+      "ttype": "country",
+      "area_km2": 92893.7,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/gf.png",
+      "primary_name": "Guyane"
+    },
+    "GG": {
+      "ttype": "country",
+      "area_km2": 3806.5,
+      "population": null,
+      "languages": "English, French, Guernésiais",
+      "flag_url": "https://flagcdn.com/w40/gg.png",
+      "primary_name": "Guernsey"
+    },
+    "GH": {
+      "ttype": "country",
+      "area_km2": 251051.4,
+      "population": 33787914,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gh.png",
+      "primary_name": "Ghana"
+    },
+    "GI": {
+      "ttype": "country",
+      "area_km2": 90.7,
+      "population": 38471,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gi.png",
+      "primary_name": "Gibraltar"
+    },
+    "GL": {
+      "ttype": "country",
+      "area_km2": 2554488.4,
+      "population": 56865,
+      "languages": "Greenlandic",
+      "flag_url": "https://flagcdn.com/w40/gl.png",
+      "primary_name": "Kalaallit Nunaat"
+    },
+    "GM": {
+      "ttype": "country",
+      "area_km2": 12975.5,
+      "population": 2697845,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gm.png",
+      "primary_name": "Gambia"
+    },
+    "GN": {
+      "ttype": "country",
+      "area_km2": 255087.3,
+      "population": 14405468,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/gn.png",
+      "primary_name": "Guinée"
+    },
+    "GP": {
+      "ttype": "country",
+      "area_km2": 11050.7,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/gp.png",
+      "primary_name": "Guadeloupe"
+    },
+    "GQ": {
+      "ttype": "country",
+      "area_km2": 39682.0,
+      "population": 1847549,
+      "languages": "French, Portuguese, Spanish",
+      "flag_url": "https://flagcdn.com/w40/gq.png",
+      "primary_name": "Guinea Ecuatorial"
+    },
+    "GR": {
+      "ttype": "country",
+      "area_km2": 239211.2,
+      "population": 10407351,
+      "languages": "Greek",
+      "flag_url": "https://flagcdn.com/w40/gr.png",
+      "primary_name": "Ελλάς"
+    },
+    "GS": {
+      "ttype": "country",
+      "area_km2": 39429.0,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gs.png",
+      "primary_name": "South Georgia and South Sandwich Islands"
+    },
+    "GT": {
+      "ttype": "country",
+      "area_km2": 116022.5,
+      "population": 18124838,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/gt.png",
+      "primary_name": "Guatemala"
+    },
+    "GU": {
+      "ttype": "country",
+      "area_km2": 1468.1,
+      "population": 166506,
+      "languages": "Chamorro, English, Spanish",
+      "flag_url": "https://flagcdn.com/w40/gu.png",
+      "primary_name": "Guam"
+    },
+    "GW": {
+      "ttype": "country",
+      "area_km2": 53424.1,
+      "population": 2153339,
+      "languages": "Portuguese, Upper Guinea Creole",
+      "flag_url": "https://flagcdn.com/w40/gw.png",
+      "primary_name": "Guiné-Bissau"
+    },
+    "GY": {
+      "ttype": "country",
+      "area_km2": 220766.2,
+      "population": 826353,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/gy.png",
+      "primary_name": "Guyana"
+    },
+    "HK": {
+      "ttype": "country",
+      "area_km2": 2755.0,
+      "population": 7536100,
+      "languages": "Chinese, English",
+      "flag_url": "https://flagcdn.com/w40/hk.png",
+      "primary_name": "Hong Kong SAR"
+    },
+    "HM": {
+      "ttype": "country",
+      "area_km2": 6552.1,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/hm.png",
+      "primary_name": "Heard Island and McDonald Islands"
+    },
+    "HN": {
+      "ttype": "country",
+      "area_km2": 153067.0,
+      "population": 10644851,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/hn.png",
+      "primary_name": "Honduras"
+    },
+    "HR": {
+      "ttype": "country",
+      "area_km2": 88105.0,
+      "population": 3859686,
+      "languages": "Croatian",
+      "flag_url": "https://flagcdn.com/w40/hr.png",
+      "primary_name": "Hrvatska"
+    },
+    "HT": {
+      "ttype": "country",
+      "area_km2": 53233.1,
+      "population": 11637398,
+      "languages": "French, Haitian Creole",
+      "flag_url": "https://flagcdn.com/w40/ht.png",
+      "primary_name": "Ayiti"
+    },
+    "HU": {
+      "ttype": "country",
+      "area_km2": 93004.8,
+      "population": 9592186,
+      "languages": "Hungarian",
+      "flag_url": "https://flagcdn.com/w40/hu.png",
+      "primary_name": "Magyarország"
+    },
+    "ID": {
+      "ttype": "country",
+      "area_km2": 5263176.0,
+      "population": 281190067,
+      "languages": "Indonesian",
+      "flag_url": "https://flagcdn.com/w40/id.png",
+      "primary_name": "Indonesia"
+    },
+    "IE": {
+      "ttype": "country",
+      "area_km2": 108576.7,
+      "population": 5311538,
+      "languages": "English, Irish",
+      "flag_url": "https://flagcdn.com/w40/ie.png",
+      "primary_name": "Éire / Ireland"
+    },
+    "IL": {
+      "ttype": "country",
+      "area_km2": 25004.1,
+      "population": 9849000,
+      "languages": "Arabic, Hebrew",
+      "flag_url": "https://flagcdn.com/w40/il.png",
+      "primary_name": "ישראל"
+    },
+    "IM": {
+      "ttype": "country",
+      "area_km2": 4483.4,
+      "population": 84165,
+      "languages": "English, Manx",
+      "flag_url": "https://flagcdn.com/w40/im.png",
+      "primary_name": "Isle of Man"
+    },
+    "IN": {
+      "ttype": "country",
+      "area_km2": 3451310.7,
+      "population": 1438069596,
+      "languages": "English, Hindi, Tamil",
+      "flag_url": "https://flagcdn.com/w40/in.png",
+      "primary_name": "India"
+    },
+    "IO": {
+      "ttype": "country",
+      "area_km2": 2797.4,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/io.png",
+      "primary_name": "British Indian Ocean Territory"
+    },
+    "IQ": {
+      "ttype": "country",
+      "area_km2": 440095.5,
+      "population": 45074049,
+      "languages": "Arabic, Aramaic, Sorani",
+      "flag_url": "https://flagcdn.com/w40/iq.png",
+      "primary_name": "العراق"
+    },
+    "IR": {
+      "ttype": "country",
+      "area_km2": 1705812.4,
+      "population": 90608707,
+      "languages": "Persian (Farsi)",
+      "flag_url": "https://flagcdn.com/w40/ir.png",
+      "primary_name": "ایران"
+    },
+    "IS": {
+      "ttype": "country",
+      "area_km2": 177057.4,
+      "population": 385663,
+      "languages": "Icelandic",
+      "flag_url": "https://flagcdn.com/w40/is.png",
+      "primary_name": "Ísland"
+    },
+    "IT": {
+      "ttype": "country",
+      "area_km2": 456910.0,
+      "population": 58984216,
+      "languages": "Italian",
+      "flag_url": "https://flagcdn.com/w40/it.png",
+      "primary_name": "Italia"
+    },
+    "JE": {
+      "ttype": "country",
+      "area_km2": 2405.0,
+      "population": null,
+      "languages": "English, French, Jèrriais",
+      "flag_url": "https://flagcdn.com/w40/je.png",
+      "primary_name": "Jersey"
+    },
+    "JM": {
+      "ttype": "country",
+      "area_km2": 50956.1,
+      "population": 2839786,
+      "languages": "English, Jamaican Patois",
+      "flag_url": "https://flagcdn.com/w40/jm.png",
+      "primary_name": "Jamaica"
+    },
+    "JO": {
+      "ttype": "country",
+      "area_km2": 89366.2,
+      "population": 11439213,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/jo.png",
+      "primary_name": "الأردن"
+    },
+    "JP": {
+      "ttype": "country",
+      "area_km2": 760324.1,
+      "population": 124516650,
+      "languages": "Japanese",
+      "flag_url": "https://flagcdn.com/w40/jp.png",
+      "primary_name": "日本"
+    },
+    "KE": {
+      "ttype": "country",
+      "area_km2": 598621.2,
+      "population": 55339003,
+      "languages": "English, Swahili",
+      "flag_url": "https://flagcdn.com/w40/ke.png",
+      "primary_name": "Kenya"
+    },
+    "KG": {
+      "ttype": "country",
+      "area_km2": 198637.2,
+      "population": 7099750,
+      "languages": "Kyrgyz, Russian",
+      "flag_url": "https://flagcdn.com/w40/kg.png",
+      "primary_name": "Кыргызстан"
+    },
+    "KH": {
+      "ttype": "country",
+      "area_km2": 203340.4,
+      "population": 17423880,
+      "languages": "Khmer",
+      "flag_url": "https://flagcdn.com/w40/kh.png",
+      "primary_name": "ព្រះរាជាណាចក្រ​កម្ពុជា"
+    },
+    "KI": {
+      "ttype": "country",
+      "area_km2": 106916.1,
+      "population": 132530,
+      "languages": "English, Gilbertese",
+      "flag_url": "https://flagcdn.com/w40/ki.png",
+      "primary_name": "Kiribati"
+    },
+    "KM": {
+      "ttype": "country",
+      "area_km2": 25352.5,
+      "population": 850387,
+      "languages": "Arabic, Comorian, French",
+      "flag_url": "https://flagcdn.com/w40/km.png",
+      "primary_name": "Comores Komori جزر القمر"
+    },
+    "KN": {
+      "ttype": "country",
+      "area_km2": 3417.1,
+      "population": 46758,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/kn.png",
+      "primary_name": "Saint Kitts and Nevis"
+    },
+    "KP": {
+      "ttype": "country",
+      "area_km2": 151308.4,
+      "population": 26418204,
+      "languages": "Korean",
+      "flag_url": "https://flagcdn.com/w40/kp.png",
+      "primary_name": "조선민주주의인민공화국"
+    },
+    "KR": {
+      "ttype": "country",
+      "area_km2": 182893.6,
+      "population": 51712619,
+      "languages": "Korean",
+      "flag_url": "https://flagcdn.com/w40/kr.png",
+      "primary_name": "대한민국"
+    },
+    "KW": {
+      "ttype": "country",
+      "area_km2": 24491.4,
+      "population": 4853420,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/kw.png",
+      "primary_name": "الكويت"
+    },
+    "KY": {
+      "ttype": "country",
+      "area_km2": 7343.9,
+      "population": 73038,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/ky.png",
+      "primary_name": "Cayman Islands"
+    },
+    "KZ": {
+      "ttype": "country",
+      "area_km2": 2752068.9,
+      "population": 20330104,
+      "languages": "Kazakh, Russian",
+      "flag_url": "https://flagcdn.com/w40/kz.png",
+      "primary_name": "Қазақстан"
+    },
+    "LA": {
+      "ttype": "country",
+      "area_km2": 229682.6,
+      "population": 7664993,
+      "languages": "Lao",
+      "flag_url": "https://flagcdn.com/w40/la.png",
+      "primary_name": "ປະເທດລາວ"
+    },
+    "LB": {
+      "ttype": "country",
+      "area_km2": 14837.0,
+      "population": 5773493,
+      "languages": "Arabic, French",
+      "flag_url": "https://flagcdn.com/w40/lb.png",
+      "primary_name": "لبنان"
+    },
+    "LC": {
+      "ttype": "country",
+      "area_km2": 4417.2,
+      "population": 179285,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/lc.png",
+      "primary_name": "Saint Lucia"
+    },
+    "LI": {
+      "ttype": "country",
+      "area_km2": 159.2,
+      "population": 39846,
+      "languages": "German",
+      "flag_url": "https://flagcdn.com/w40/li.png",
+      "primary_name": "Liechtenstein"
+    },
+    "LK": {
+      "ttype": "country",
+      "area_km2": 97029.5,
+      "population": 22037000,
+      "languages": "Sinhala, Tamil",
+      "flag_url": "https://flagcdn.com/w40/lk.png",
+      "primary_name": "Sri Lanka"
+    },
+    "LR": {
+      "ttype": "country",
+      "area_km2": 108527.2,
+      "population": 5493031,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/lr.png",
+      "primary_name": "Liberia"
+    },
+    "LS": {
+      "ttype": "country",
+      "area_km2": 30552.4,
+      "population": 2311472,
+      "languages": "English, Sotho",
+      "flag_url": "https://flagcdn.com/w40/ls.png",
+      "primary_name": "Lesotho"
+    },
+    "LT": {
+      "ttype": "country",
+      "area_km2": 67141.7,
+      "population": 2871585,
+      "languages": "Lithuanian",
+      "flag_url": "https://flagcdn.com/w40/lt.png",
+      "primary_name": "Lietuva"
+    },
+    "LU": {
+      "ttype": "country",
+      "area_km2": 2599.6,
+      "population": 666430,
+      "languages": "French, German, Luxembourgish",
+      "flag_url": "https://flagcdn.com/w40/lu.png",
+      "primary_name": "Lëtzebuerg"
+    },
+    "LV": {
+      "ttype": "country",
+      "area_km2": 75286.5,
+      "population": 1883710,
+      "languages": "Latvian",
+      "flag_url": "https://flagcdn.com/w40/lv.png",
+      "primary_name": "Latvija"
+    },
+    "LY": {
+      "ttype": "country",
+      "area_km2": 1725608.8,
+      "population": 7305659,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/ly.png",
+      "primary_name": "ⵍⵉⴱⵢⴰ ليبيا Libya"
+    },
+    "MA": {
+      "ttype": "country",
+      "area_km2": 743660.9,
+      "population": 37712505,
+      "languages": "Arabic, Berber",
+      "flag_url": "https://flagcdn.com/w40/ma.png",
+      "primary_name": "Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+    },
+    "MC": {
+      "ttype": "country",
+      "area_km2": 79.8,
+      "population": 38956,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/mc.png",
+      "primary_name": "Monaco"
+    },
+    "MD": {
+      "ttype": "country",
+      "area_km2": 33857.2,
+      "population": 2457783,
+      "languages": "Moldavian",
+      "flag_url": "https://flagcdn.com/w40/md.png",
+      "primary_name": "Moldova"
+    },
+    "ME": {
+      "ttype": "country",
+      "area_km2": 16130.6,
+      "population": 623529,
+      "languages": "Montenegrin",
+      "flag_url": "https://flagcdn.com/w40/me.png",
+      "primary_name": "Crna Gora / Црна Гора"
+    },
+    "MF": {
+      "ttype": "country",
+      "area_km2": 776.7,
+      "population": 27515,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/mf.png",
+      "primary_name": "Saint-Martin"
+    },
+    "MG": {
+      "ttype": "country",
+      "area_km2": 716225.1,
+      "population": 31195932,
+      "languages": "French, Malagasy",
+      "flag_url": "https://flagcdn.com/w40/mg.png",
+      "primary_name": "Madagasikara / Madagascar"
+    },
+    "MH": {
+      "ttype": "country",
+      "area_km2": 226396.0,
+      "population": 38827,
+      "languages": "English, Marshallese",
+      "flag_url": "https://flagcdn.com/w40/mh.png",
+      "primary_name": "Ṃajeḷ"
+    },
+    "MK": {
+      "ttype": "country",
+      "area_km2": 25451.2,
+      "population": 1827816,
+      "languages": "Macedonian",
+      "flag_url": "https://flagcdn.com/w40/mk.png",
+      "primary_name": "Северна Македонија"
+    },
+    "ML": {
+      "ttype": "country",
+      "area_km2": 1252447.4,
+      "population": 23769127,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/ml.png",
+      "primary_name": "Mali"
+    },
+    "MM": {
+      "ttype": "country",
+      "area_km2": 819192.3,
+      "population": 54133798,
+      "languages": "Burmese",
+      "flag_url": "https://flagcdn.com/w40/mm.png",
+      "primary_name": "မြန်မာ"
+    },
+    "MN": {
+      "ttype": "country",
+      "area_km2": 1565130.2,
+      "population": 3481145,
+      "languages": "Mongolian",
+      "flag_url": "https://flagcdn.com/w40/mn.png",
+      "primary_name": "Монгол улс ᠮᠤᠩᠭᠤᠯ ᠤᠯᠤᠰ"
+    },
+    "MO": {
+      "ttype": "country",
+      "area_km2": 115.1,
+      "population": 678800,
+      "languages": "Chinese, Portuguese",
+      "flag_url": "https://flagcdn.com/w40/mo.png",
+      "primary_name": "Macao SAR"
+    },
+    "MP": {
+      "ttype": "country",
+      "area_km2": 5080.3,
+      "population": 45143,
+      "languages": "Carolinian, Chamorro, English",
+      "flag_url": "https://flagcdn.com/w40/mp.png",
+      "primary_name": "Northern Mariana Islands"
+    },
+    "MQ": {
+      "ttype": "country",
+      "area_km2": 6428.5,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/mq.png",
+      "primary_name": "Martinique"
+    },
+    "MR": {
+      "ttype": "country",
+      "area_km2": 1058313.6,
+      "population": 5022441,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/mr.png",
+      "primary_name": "Mauritanie موريتانيا"
+    },
+    "MS": {
+      "ttype": "country",
+      "area_km2": 1852.3,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/ms.png",
+      "primary_name": "Montserrat"
+    },
+    "MT": {
+      "ttype": "country",
+      "area_km2": 4330.4,
+      "population": 552747,
+      "languages": "English, Maltese",
+      "flag_url": "https://flagcdn.com/w40/mt.png",
+      "primary_name": "Malta"
+    },
+    "MU": {
+      "ttype": "country",
+      "area_km2": 20847.0,
+      "population": 1248647,
+      "languages": "English, French, Mauritian Creole",
+      "flag_url": "https://flagcdn.com/w40/mu.png",
+      "primary_name": "Mauritius / Maurice"
+    },
+    "MV": {
+      "ttype": "country",
+      "area_km2": 114499.4,
+      "population": 525994,
+      "languages": "Maldivian",
+      "flag_url": "https://flagcdn.com/w40/mv.png",
+      "primary_name": "ދިވެހިރާއްޖެ"
+    },
+    "MW": {
+      "ttype": "country",
+      "area_km2": 118698.4,
+      "population": 21104482,
+      "languages": "Chewa, English",
+      "flag_url": "https://flagcdn.com/w40/mw.png",
+      "primary_name": "Malawi"
+    },
+    "MX": {
+      "ttype": "country",
+      "area_km2": 2249313.6,
+      "population": 129739759,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/mx.png",
+      "primary_name": "México"
+    },
+    "MY": {
+      "ttype": "country",
+      "area_km2": 494221.5,
+      "population": 35126298,
+      "languages": "English, Malay",
+      "flag_url": "https://flagcdn.com/w40/my.png",
+      "primary_name": "Malaysia"
+    },
+    "MZ": {
+      "ttype": "country",
+      "area_km2": 855872.9,
+      "population": 33635160,
+      "languages": "Portuguese",
+      "flag_url": "https://flagcdn.com/w40/mz.png",
+      "primary_name": "Moçambique"
+    },
+    "NA": {
+      "ttype": "country",
+      "area_km2": 856919.1,
+      "population": 2963095,
+      "languages": "Afrikaans, English, German, Herero, Khoekhoe, Kwangali, Lozi, Ndonga, Tswana",
+      "flag_url": "https://flagcdn.com/w40/na.png",
+      "primary_name": "Namibia"
+    },
+    "NC": {
+      "ttype": "country",
+      "area_km2": 140305.8,
+      "population": 289870,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/nc.png",
+      "primary_name": "Nouvelle-Calédonie"
+    },
+    "NE": {
+      "ttype": "country",
+      "area_km2": 1180754.1,
+      "population": 26159867,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/ne.png",
+      "primary_name": "Niger"
+    },
+    "NF": {
+      "ttype": "country",
+      "area_km2": 2461.5,
+      "population": null,
+      "languages": "English, Norfuk",
+      "flag_url": "https://flagcdn.com/w40/nf.png",
+      "primary_name": "Norfolk Island"
+    },
+    "NG": {
+      "ttype": "country",
+      "area_km2": 927757.2,
+      "population": 227882945,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/ng.png",
+      "primary_name": "Nigeria"
+    },
+    "NI": {
+      "ttype": "country",
+      "area_km2": 168001.0,
+      "population": 6823613,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/ni.png",
+      "primary_name": "Nicaragua"
+    },
+    "NL": {
+      "ttype": "country",
+      "area_km2": 49403.5,
+      "population": 17877117,
+      "languages": "Dutch",
+      "flag_url": "https://flagcdn.com/w40/nl.png",
+      "primary_name": "Nederland"
+    },
+    "NO": {
+      "ttype": "country",
+      "area_km2": 468994.0,
+      "population": 5519601,
+      "languages": "Norwegian Bokmål, Norwegian Nynorsk, Sami",
+      "flag_url": "https://flagcdn.com/w40/no.png",
+      "primary_name": "Norge"
+    },
+    "NP": {
+      "ttype": "country",
+      "area_km2": 147567.3,
+      "population": 29694614,
+      "languages": "Nepali",
+      "flag_url": "https://flagcdn.com/w40/np.png",
+      "primary_name": "नेपाल"
+    },
+    "NR": {
+      "ttype": "country",
+      "area_km2": 1941.6,
+      "population": 11875,
+      "languages": "English, Nauru",
+      "flag_url": "https://flagcdn.com/w40/nr.png",
+      "primary_name": "Naoero"
+    },
+    "NU": {
+      "ttype": "country",
+      "area_km2": 3176.0,
+      "population": null,
+      "languages": "English, Niuean",
+      "flag_url": "https://flagcdn.com/w40/nu.png",
+      "primary_name": "Niue"
+    },
+    "NZ": {
+      "ttype": "country",
+      "area_km2": 449038.3,
+      "population": 5200000,
+      "languages": "English, Māori, New Zealand Sign Language",
+      "flag_url": "https://flagcdn.com/w40/nz.png",
+      "primary_name": "New Zealand"
+    },
+    "OM": {
+      "ttype": "country",
+      "area_km2": 360970.1,
+      "population": 5049269,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/om.png",
+      "primary_name": "عمان"
+    },
+    "PA": {
+      "ttype": "country",
+      "area_km2": 166228.4,
+      "population": 4458759,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/pa.png",
+      "primary_name": "Panamá"
+    },
+    "PE": {
+      "ttype": "country",
+      "area_km2": 2144091.4,
+      "population": 33845617,
+      "languages": "Aymara, Quechua, Spanish",
+      "flag_url": "https://flagcdn.com/w40/pe.png",
+      "primary_name": "Perú"
+    },
+    "PF": {
+      "ttype": "country",
+      "area_km2": 250097.5,
+      "population": 281118,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/pf.png",
+      "primary_name": "Polynésie Française"
+    },
+    "PG": {
+      "ttype": "country",
+      "area_km2": 1198082.2,
+      "population": 10389635,
+      "languages": "English, Hiri Motu, Tok Pisin",
+      "flag_url": "https://flagcdn.com/w40/pg.png",
+      "primary_name": "Papua Niugini"
+    },
+    "PH": {
+      "ttype": "country",
+      "area_km2": 993517.4,
+      "population": 114891199,
+      "languages": "English, Filipino",
+      "flag_url": "https://flagcdn.com/w40/ph.png",
+      "primary_name": "Philippines"
+    },
+    "PK": {
+      "ttype": "country",
+      "area_km2": 904514.9,
+      "population": 247504495,
+      "languages": "English, Urdu",
+      "flag_url": "https://flagcdn.com/w40/pk.png",
+      "primary_name": "پاکستان"
+    },
+    "PL": {
+      "ttype": "country",
+      "area_km2": 322717.2,
+      "population": 36687353,
+      "languages": "Polish",
+      "flag_url": "https://flagcdn.com/w40/pl.png",
+      "primary_name": "Polska"
+    },
+    "PM": {
+      "ttype": "country",
+      "area_km2": 3601.7,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/pm.png",
+      "primary_name": "Saint-Pierre-et-Miquelon"
+    },
+    "PN": {
+      "ttype": "country",
+      "area_km2": 7506.1,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/pn.png",
+      "primary_name": "Pitcairn"
+    },
+    "PR": {
+      "ttype": "country",
+      "area_km2": 22114.6,
+      "population": 3203794,
+      "languages": "English, Spanish",
+      "flag_url": "https://flagcdn.com/w40/pr.png",
+      "primary_name": "Puerto Rico"
+    },
+    "PT": {
+      "ttype": "country",
+      "area_km2": 159188.5,
+      "population": 10578174,
+      "languages": "Portuguese",
+      "flag_url": "https://flagcdn.com/w40/pt.png",
+      "primary_name": "Portugal"
+    },
+    "PW": {
+      "ttype": "country",
+      "area_km2": 89668.2,
+      "population": 17727,
+      "languages": "English, Palauan",
+      "flag_url": "https://flagcdn.com/w40/pw.png",
+      "primary_name": "Belau"
+    },
+    "PY": {
+      "ttype": "country",
+      "area_km2": 399601.0,
+      "population": 6844146,
+      "languages": "Guaraní, Spanish",
+      "flag_url": "https://flagcdn.com/w40/py.png",
+      "primary_name": "Paraguay / Paraguái"
+    },
+    "QA": {
+      "ttype": "country",
+      "area_km2": 23217.4,
+      "population": 2656032,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/qa.png",
+      "primary_name": "قطر"
+    },
+    "RE": {
+      "ttype": "country",
+      "area_km2": 8366.9,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/re.png",
+      "primary_name": "La Réunion"
+    },
+    "RO": {
+      "ttype": "country",
+      "area_km2": 243667.2,
+      "population": 19061062,
+      "languages": "Romanian",
+      "flag_url": "https://flagcdn.com/w40/ro.png",
+      "primary_name": "România"
+    },
+    "RS": {
+      "ttype": "country",
+      "area_km2": 77586.2,
+      "population": 6623183,
+      "languages": "Serbian",
+      "flag_url": "https://flagcdn.com/w40/rs.png",
+      "primary_name": "Србија"
+    },
+    "RU": {
+      "ttype": "country",
+      "area_km2": 18259522.4,
+      "population": 143826130,
+      "languages": "Russian",
+      "flag_url": "https://flagcdn.com/w40/ru.png",
+      "primary_name": "Россия"
+    },
+    "RW": {
+      "ttype": "country",
+      "area_km2": 25277.6,
+      "population": 13954471,
+      "languages": "English, French, Kinyarwanda",
+      "flag_url": "https://flagcdn.com/w40/rw.png",
+      "primary_name": "Rwanda"
+    },
+    "SA": {
+      "ttype": "country",
+      "area_km2": 2047108.8,
+      "population": 33702731,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/sa.png",
+      "primary_name": "السعودية"
+    },
+    "SB": {
+      "ttype": "country",
+      "area_km2": 242832.3,
+      "population": 800005,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/sb.png",
+      "primary_name": "Solomon Islands"
+    },
+    "SC": {
+      "ttype": "country",
+      "area_km2": 53417.4,
+      "population": 119773,
+      "languages": "English, French, Seychellois Creole",
+      "flag_url": "https://flagcdn.com/w40/sc.png",
+      "primary_name": "Sesel"
+    },
+    "SD": {
+      "ttype": "country",
+      "area_km2": 1854792.3,
+      "population": 50042791,
+      "languages": "Arabic, English",
+      "flag_url": "https://flagcdn.com/w40/sd.png",
+      "primary_name": "السودان"
+    },
+    "SE": {
+      "ttype": "country",
+      "area_km2": 531948.2,
+      "population": 10536632,
+      "languages": "Swedish",
+      "flag_url": "https://flagcdn.com/w40/se.png",
+      "primary_name": "Sverige"
+    },
+    "SG": {
+      "ttype": "country",
+      "area_km2": 1721.5,
+      "population": 5917648,
+      "languages": "Chinese, English, Malay, Tamil",
+      "flag_url": "https://flagcdn.com/w40/sg.png",
+      "primary_name": "Singapore"
+    },
+    "SH": {
+      "ttype": "country",
+      "area_km2": 12441.7,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/sh.png",
+      "primary_name": "Saint Helena, Ascension and Tristan da Cunha"
+    },
+    "SI": {
+      "ttype": "country",
+      "area_km2": 20483.6,
+      "population": 2120461,
+      "languages": "Slovene",
+      "flag_url": "https://flagcdn.com/w40/si.png",
+      "primary_name": "Slovenija"
+    },
+    "SJ": {
+      "ttype": "country",
+      "area_km2": 151074.5,
+      "population": null,
+      "languages": "Norwegian",
+      "flag_url": "https://flagcdn.com/w40/sj.png",
+      "primary_name": "Svalbard"
+    },
+    "SK": {
+      "ttype": "country",
+      "area_km2": 49024.8,
+      "population": 5426740,
+      "languages": "Slovak",
+      "flag_url": "https://flagcdn.com/w40/sk.png",
+      "primary_name": "Slovensko"
+    },
+    "SL": {
+      "ttype": "country",
+      "area_km2": 83531.7,
+      "population": 8460512,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/sl.png",
+      "primary_name": "Sierra Leone"
+    },
+    "SM": {
+      "ttype": "country",
+      "area_km2": 60.9,
+      "population": 33860,
+      "languages": "Italian",
+      "flag_url": "https://flagcdn.com/w40/sm.png",
+      "primary_name": "San Marino"
+    },
+    "SN": {
+      "ttype": "country",
+      "area_km2": 207444.5,
+      "population": 18077573,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/sn.png",
+      "primary_name": "Sénégal"
+    },
+    "SO": {
+      "ttype": "country",
+      "area_km2": 704635.6,
+      "population": 18358615,
+      "languages": "Arabic, Somali",
+      "flag_url": "https://flagcdn.com/w40/so.png",
+      "primary_name": "Soomaaliya الصومال"
+    },
+    "SR": {
+      "ttype": "country",
+      "area_km2": 153724.5,
+      "population": 628886,
+      "languages": "Dutch",
+      "flag_url": "https://flagcdn.com/w40/sr.png",
+      "primary_name": "Suriname"
+    },
+    "SS": {
+      "ttype": "country",
+      "area_km2": 642563.8,
+      "population": 11483374,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/ss.png",
+      "primary_name": "South Sudan جنوب السودان"
+    },
+    "ST": {
+      "ttype": "country",
+      "area_km2": 16462.6,
+      "population": 230871,
+      "languages": "Portuguese",
+      "flag_url": "https://flagcdn.com/w40/st.png",
+      "primary_name": "São Tomé e Príncipe"
+    },
+    "SV": {
+      "ttype": "country",
+      "area_km2": 27415.2,
+      "population": 6309624,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/sv.png",
+      "primary_name": "El Salvador"
+    },
+    "SX": {
+      "ttype": "country",
+      "area_km2": 576.0,
+      "population": 42749,
+      "languages": "Dutch, English, French",
+      "flag_url": "https://flagcdn.com/w40/sx.png",
+      "primary_name": "Sint Maarten"
+    },
+    "SY": {
+      "ttype": "country",
+      "area_km2": 190345.1,
+      "population": 23594623,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/sy.png",
+      "primary_name": "سوريا"
+    },
+    "SZ": {
+      "ttype": "country",
+      "area_km2": 17357.1,
+      "population": 1230506,
+      "languages": "English, Swazi",
+      "flag_url": "https://flagcdn.com/w40/sz.png",
+      "primary_name": "Eswatini"
+    },
+    "TC": {
+      "ttype": "country",
+      "area_km2": 17228.8,
+      "population": 46198,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/tc.png",
+      "primary_name": "Turks and Caicos Islands"
+    },
+    "TD": {
+      "ttype": "country",
+      "area_km2": 1272957.5,
+      "population": 19319064,
+      "languages": "Arabic, French",
+      "flag_url": "https://flagcdn.com/w40/td.png",
+      "primary_name": "Tchad تشاد"
+    },
+    "TF": {
+      "ttype": "country",
+      "area_km2": 53177.9,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/tf.png",
+      "primary_name": "Terres australes et antarctiques françaises"
+    },
+    "TG": {
+      "ttype": "country",
+      "area_km2": 57884.5,
+      "population": 8223850,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/tg.png",
+      "primary_name": "Togo"
+    },
+    "TH": {
+      "ttype": "country",
+      "area_km2": 626323.9,
+      "population": 71702435,
+      "languages": "Thai",
+      "flag_url": "https://flagcdn.com/w40/th.png",
+      "primary_name": "ประเทศไทย"
+    },
+    "TJ": {
+      "ttype": "country",
+      "area_km2": 141278.4,
+      "population": 10389799,
+      "languages": "Russian, Tajik",
+      "flag_url": "https://flagcdn.com/w40/tj.png",
+      "primary_name": "Тоҷикистон"
+    },
+    "TK": {
+      "ttype": "country",
+      "area_km2": 7064.0,
+      "population": null,
+      "languages": "English, Samoan, Tokelauan",
+      "flag_url": "https://flagcdn.com/w40/tk.png",
+      "primary_name": "Tokelau"
+    },
+    "TL": {
+      "ttype": "country",
+      "area_km2": 29031.3,
+      "population": 1384286,
+      "languages": "Portuguese, Tetum",
+      "flag_url": "https://flagcdn.com/w40/tl.png",
+      "primary_name": "Timor-Leste"
+    },
+    "TM": {
+      "ttype": "country",
+      "area_km2": 506382.2,
+      "population": 7364438,
+      "languages": "Russian, Turkmen",
+      "flag_url": "https://flagcdn.com/w40/tm.png",
+      "primary_name": "Türkmenistan"
+    },
+    "TN": {
+      "ttype": "country",
+      "area_km2": 189798.5,
+      "population": 12200431,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/tn.png",
+      "primary_name": "تونس"
+    },
+    "TO": {
+      "ttype": "country",
+      "area_km2": 40656.8,
+      "population": 104597,
+      "languages": "English, Tongan",
+      "flag_url": "https://flagcdn.com/w40/to.png",
+      "primary_name": "Tonga"
+    },
+    "TR": {
+      "ttype": "country",
+      "area_km2": 856081.2,
+      "population": 85325965,
+      "languages": "Turkish",
+      "flag_url": "https://flagcdn.com/w40/tr.png",
+      "primary_name": "Türkiye"
+    },
+    "TT": {
+      "ttype": "country",
+      "area_km2": 21647.7,
+      "population": 1367510,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/tt.png",
+      "primary_name": "Trinidad and Tobago"
+    },
+    "TV": {
+      "ttype": "country",
+      "area_km2": 27244.9,
+      "population": 9816,
+      "languages": "English, Tuvaluan",
+      "flag_url": "https://flagcdn.com/w40/tv.png",
+      "primary_name": "Tuvalu"
+    },
+    "TW": {
+      "ttype": "country",
+      "area_km2": 91126.8,
+      "population": null,
+      "languages": "Chinese",
+      "flag_url": "https://flagcdn.com/w40/tw.png",
+      "primary_name": "臺灣"
+    },
+    "TZ": {
+      "ttype": "country",
+      "area_km2": 983862.1,
+      "population": 66617606,
+      "languages": "English, Swahili",
+      "flag_url": "https://flagcdn.com/w40/tz.png",
+      "primary_name": "Tanzania"
+    },
+    "UA": {
+      "ttype": "country",
+      "area_km2": 639911.7,
+      "population": 37732836,
+      "languages": "Ukrainian",
+      "flag_url": "https://flagcdn.com/w40/ua.png",
+      "primary_name": "Україна"
+    },
+    "UG": {
+      "ttype": "country",
+      "area_km2": 241484.9,
+      "population": 48656601,
+      "languages": "English, Swahili",
+      "flag_url": "https://flagcdn.com/w40/ug.png",
+      "primary_name": "Uganda"
+    },
+    "UM": {
+      "ttype": "country",
+      "area_km2": 18112.0,
+      "population": null,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/um.png",
+      "primary_name": "United States Minor Outlying Islands"
+    },
+    "US": {
+      "ttype": "country",
+      "area_km2": 10275663.0,
+      "population": 336755052,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/us.png",
+      "primary_name": "United States"
+    },
+    "UY": {
+      "ttype": "country",
+      "area_km2": 201110.7,
+      "population": 3388081,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/uy.png",
+      "primary_name": "Uruguay"
+    },
+    "UZ": {
+      "ttype": "country",
+      "area_km2": 447588.8,
+      "population": 35652307,
+      "languages": "Russian, Uzbek",
+      "flag_url": "https://flagcdn.com/w40/uz.png",
+      "primary_name": "Oʻzbekiston"
+    },
+    "VA": {
+      "ttype": "country",
+      "area_km2": 0.3,
+      "population": null,
+      "languages": "Italian, Latin",
+      "flag_url": "https://flagcdn.com/w40/va.png",
+      "primary_name": "Civitas Vaticana - Città del Vaticano"
+    },
+    "VC": {
+      "ttype": "country",
+      "area_km2": 7330.7,
+      "population": 101323,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/vc.png",
+      "primary_name": "Saint Vincent and the Grenadines"
+    },
+    "VE": {
+      "ttype": "country",
+      "area_km2": 1004100.9,
+      "population": 28300854,
+      "languages": "Spanish",
+      "flag_url": "https://flagcdn.com/w40/ve.png",
+      "primary_name": "Venezuela"
+    },
+    "VG": {
+      "ttype": "country",
+      "area_km2": 5197.2,
+      "population": 38985,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/vg.png",
+      "primary_name": "British Virgin Islands"
+    },
+    "VI": {
+      "ttype": "country",
+      "area_km2": 1884.9,
+      "population": 104917,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/vi.png",
+      "primary_name": "United States Virgin Islands"
+    },
+    "VN": {
+      "ttype": "country",
+      "area_km2": 486458.1,
+      "population": 100352192,
+      "languages": "Vietnamese",
+      "flag_url": "https://flagcdn.com/w40/vn.png",
+      "primary_name": "Việt Nam"
+    },
+    "VU": {
+      "ttype": "country",
+      "area_km2": 126623.1,
+      "population": 320409,
+      "languages": "Bislama, English, French",
+      "flag_url": "https://flagcdn.com/w40/vu.png",
+      "primary_name": "Vanuatu"
+    },
+    "WF": {
+      "ttype": "country",
+      "area_km2": 5696.3,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/wf.png",
+      "primary_name": "Wallis-et-Futuna"
+    },
+    "WS": {
+      "ttype": "country",
+      "area_km2": 12865.8,
+      "population": 216663,
+      "languages": "English, Samoan",
+      "flag_url": "https://flagcdn.com/w40/ws.png",
+      "primary_name": "Sāmoa"
+    },
+    "XK": {
+      "ttype": "country",
+      "area_km2": 10909.2,
+      "population": 1682668,
+      "languages": "Albanian, Serbian",
+      "flag_url": "https://flagcdn.com/w40/xk.png",
+      "primary_name": "Kosova / Kosovo"
+    },
+    "YE": {
+      "ttype": "country",
+      "area_km2": 522805.9,
+      "population": 39390799,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/ye.png",
+      "primary_name": "اليمن"
+    },
+    "YT": {
+      "ttype": "country",
+      "area_km2": 6361.1,
+      "population": null,
+      "languages": "French",
+      "flag_url": "https://flagcdn.com/w40/yt.png",
+      "primary_name": "Mayotte"
+    },
+    "ZA": {
+      "ttype": "country",
+      "area_km2": 1291500.6,
+      "population": 63212384,
+      "languages": "Afrikaans, English, Northern Sotho, Southern Ndebele, Southern Sotho, Swazi, Tsonga, Tswana, Venda, Xhosa, Zulu",
+      "flag_url": "https://flagcdn.com/w40/za.png",
+      "primary_name": "South Africa"
+    },
+    "ZM": {
+      "ttype": "country",
+      "area_km2": 750733.5,
+      "population": 20723965,
+      "languages": "English",
+      "flag_url": "https://flagcdn.com/w40/zm.png",
+      "primary_name": "Zambia"
+    },
+    "ZW": {
+      "ttype": "country",
+      "area_km2": 390665.1,
+      "population": 16340822,
+      "languages": "Chewa, Chibarwe, English, Kalanga, Khoisan, Ndau, Northern Ndebele, Shona, Sotho, Tonga, Tsonga, Tswana, Venda, Xhosa, Zimbabwean Sign Language",
+      "flag_url": "https://flagcdn.com/w40/zw.png",
+      "primary_name": "Zimbabwe"
+    },
+    "PS": {
+      "ttype": "country",
+      "area_km2": 6104.5,
+      "population": 5165775,
+      "languages": "Arabic",
+      "flag_url": "https://flagcdn.com/w40/ps.png",
+      "primary_name": "Palestine"
+    }
+  }
+}

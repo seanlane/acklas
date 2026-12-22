@@ -1,0 +1,216 @@
+/* Header chrome. Claim box stays Plex. */
+.mc-hdr {
+  height: 100%;
+  border-bottom: 1.5px solid var(--rule);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 10px;
+  background: var(--paper);
+  font-family: var(--font-chrome);
+  color: var(--ink);
+  box-sizing: border-box;
+}
+
+.mc-hdr .wm {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: inherit;
+}
+
+.mc-hdr .wm span {
+  color: var(--hot);
+  letter-spacing: 0;
+}
+
+.mc-hdr .nav {
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  gap: 6px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.mc-hdr .nav a {
+  text-decoration: none;
+  padding: 2px 6px;
+  border: 1px solid transparent;
+  color: inherit;
+}
+
+.mc-hdr .nav a[aria-current='page'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.mc-hdr .cmd {
+  flex: 1 1 220px;
+  min-width: 0;
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  height: 28px;
+  max-width: 560px;
+  font-family: var(--font-mono);
+}
+
+.mc-hdr .cmd input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  font: inherit;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  padding: 0 8px;
+  color: var(--ink);
+  outline: none;
+}
+
+.mc-hdr .cmd input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+  transition: opacity 0.15s ease;
+}
+
+.mc-hdr .cmd input:focus::placeholder {
+  opacity: 0;
+}
+
+.mc-hdr .cmd button {
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 10px;
+  font-family: var(--font-mono);
+  background: transparent;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* Burnt-orange CTA — must beat `.mc-hdr .cmd button` (0,2,1).
+   Fill darker than --hot so white text clears WCAG AA (4.5:1). */
+.mc-hdr .cmd button.cmd-claim {
+  border-color: #a55518;
+  background: #a55518;
+  color: #fff;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  padding: 0 12px;
+}
+
+.mc-hdr .cmd button.cmd-claim:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.mc-hdr .cmd button.cmd-curl {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.mc-hdr .cmd button.cmd-curl:hover {
+  background: var(--fog);
+}
+
+.mc-hdr .cmd-curl-icon {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.mc-hdr .stamp {
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.mc-hdr .stamp b {
+  font-weight: 700;
+}
+
+.mc-hdr .stamp-clock {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.15;
+  gap: 0;
+}
+
+.mc-hdr .stamp-clock .lbl {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.mc-hdr .stamp-sync {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 1px 6px 2px;
+  border: 1px solid var(--hair);
+  color: var(--muted);
+}
+
+.mc-hdr .stamp-sync b {
+  color: var(--ink);
+}
+
+.mc-hdr .stamp .ok {
+  color: var(--ok);
+}
+
+.mc-hdr .stamp .hot {
+  color: var(--hot);
+}
+
+.mc-hdr .stamp .muted {
+  color: var(--muted);
+}
+
+.mc-hdr .menu {
+  display: none;
+  font-family: var(--font-chrome);
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  cursor: pointer;
+  color: inherit;
+}
+
+.mc-hdr .claim-sheet {
+  display: none;
+}
+
+.mc-hdr button:focus-visible,
+.mc-hdr input:focus-visible,
+.mc-hdr a:focus-visible {
+  outline: 2px solid var(--hot);
+  outline-offset: 1px;
+}

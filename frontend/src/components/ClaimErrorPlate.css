@@ -1,0 +1,49 @@
+.claim-error {
+  font-family: var(--font-data);
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.claim-error-hd {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: start;
+  padding: 0;
+}
+
+.claim-error-code {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.1;
+  border-left: 6px solid var(--hot);
+  padding-left: 6px;
+}
+
+.claim-error-code small {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.claim-error-badge {
+  color: var(--hot);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.claim-error-detail {
+  margin: 8px 0 0;
+  padding: 6px 8px;
+  font: inherit;
+  font-size: 11px;
+  line-height: 1.35;
+  background: var(--fog);
+  border: 1px solid var(--rule);
+  white-space: pre-wrap;
+  word-break: break-all;
+  user-select: all;
+}

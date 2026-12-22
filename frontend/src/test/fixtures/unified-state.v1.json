@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "generated_at_ms": 1700000000000,
+  "scores": {
+    "hour": {
+      "colo": [
+        {
+          "name": "alice",
+          "territories": "SJC",
+          "ip_count": 2,
+          "latest": 1700000001000,
+          "score": 1
+        }
+      ],
+      "region": [
+        {
+          "name": "alice",
+          "territories": "US-CA",
+          "ip_count": 2,
+          "latest": 1700000001000,
+          "score": 1
+        }
+      ],
+      "country": [
+        {
+          "name": "alice",
+          "territories": "US",
+          "ip_count": 2,
+          "latest": 1700000001000,
+          "score": 1
+        }
+      ]
+    },
+    "day": {
+      "colo": [
+        {
+          "name": "alice",
+          "territories": "SJC",
+          "ip_count": 2,
+          "latest": 1700000001000,
+          "score": 1
+        }
+      ],
+      "region": [],
+      "country": []
+    },
+    "week": {
+      "colo": [
+        {
+          "name": "bob",
+          "territories": "SLC",
+          "ip_count": 1,
+          "latest": 1699990000000,
+          "score": 1
+        }
+      ],
+      "region": [],
+      "country": []
+    },
+    "month": {
+      "colo": [],
+      "region": [],
+      "country": [
+        {
+          "name": "carol",
+          "territories": "CA",
+          "ip_count": 5,
+          "latest": 1699000000000,
+          "score": 1
+        }
+      ]
+    },
+    "all_time": {
+      "colo": [
+        {
+          "name": "alice",
+          "territories": "SJC,SLC",
+          "ip_count": 10,
+          "latest": 1700000001000,
+          "score": 3
+        }
+      ],
+      "region": [
+        {
+          "name": "alice",
+          "territories": "US-CA,US-UT",
+          "ip_count": 10,
+          "latest": 1700000001000,
+          "score": 2
+        }
+      ],
+      "country": [
+        {
+          "name": "alice",
+          "territories": "US",
+          "ip_count": 10,
+          "latest": 1700000001000,
+          "score": 1
+        }
+      ]
+    }
+  },
+  "recents": [
+    {
+      "name": "alice",
+      "country": "US",
+      "region": "US-CA",
+      "colo": "SJC",
+      "time_ms": 1700000001000,
+      "ip": "203.x.x.x"
+    },
+    {
+      "name": "bob",
+      "country": "US",
+      "region": "US-UT",
+      "colo": "SLC",
+      "time_ms": 1699990000000,
+      "ip": "2001:db8:abcd::1"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Local toolchain via https://mise.jdx.dev — not read by Cloudflare Pages.
+# Pages/CI Node pin: repo-root + frontend/.node-version (keep in sync with [tools].node).
+[tools]
+node = "26.15.0"

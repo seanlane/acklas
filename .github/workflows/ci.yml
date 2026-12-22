@@ -1,0 +1,156 @@
+name: CI
+
+on:
+  push:
+    branches: [staging, main]
+  pull_request:
+
+# paths-filter uses the PR files API on pull_request.
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      api: ${{ steps.filter.outputs.api }}
+      claim-worker: ${{ steps.filter.outputs.claim-worker }}
+      feed-worker: ${{ steps.filter.outputs.feed-worker }}
+      tiles-worker: ${{ steps.filter.outputs.tiles-worker }}
+      frontend: ${{ steps.filter.outputs.frontend }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            api:
+              - 'api/**'
+              - 'Makefile'
+              - '.github/workflows/ci.yml'
+            claim-worker:
+              - 'claim-worker/**'
+              - 'Makefile'
+              - '.node-version'
+              - 'mise.toml'
+              - '.github/workflows/ci.yml'
+            feed-worker:
+              - 'feed-worker/**'
+              - 'Makefile'
+              - '.node-version'
+              - 'mise.toml'
+              - '.github/workflows/ci.yml'
+            tiles-worker:
+              - 'tiles-worker/**'
+              - 'Makefile'
+              - '.node-version'
+              - 'mise.toml'
+              - '.github/workflows/ci.yml'
+            frontend:
+              - 'frontend/**'
+              - 'Makefile'
+              - '.node-version'
+              - 'mise.toml'
+              - '.github/workflows/ci.yml'
+
+  api:
+    needs: changes
+    if: needs.changes.outputs.api == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: api/go.mod
+          cache-dependency-path: api/go.sum
+      - run: make test-api
+
+  claim-worker:
+    needs: changes
+    if: needs.changes.outputs.claim-worker == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: claim-worker/package-lock.json
+      - run: cd claim-worker && npm ci
+      - run: make test-worker
+
+  feed-worker:
+    needs: changes
+    if: needs.changes.outputs.feed-worker == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: feed-worker/package-lock.json
+      - run: cd feed-worker && npm ci
+      - run: make test-feed
+
+  tiles-worker:
+    needs: changes
+    if: needs.changes.outputs.tiles-worker == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: tiles-worker/package-lock.json
+      - run: cd tiles-worker && npm ci
+      - run: make test-tiles
+
+  frontend:
+    needs: changes
+    if: needs.changes.outputs.frontend == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: cd frontend && npm ci
+      - run: make test-frontend
+
+  # Sole required status check: skipped service jobs are OK; any failure/cancel fails the gate.
+  ci:
+    name: CI
+    needs: [changes, api, claim-worker, feed-worker, tiles-worker, frontend]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify selected jobs
+        run: |
+          set -euo pipefail
+          echo "changes=${{ needs.changes.result }}"
+          echo "api=${{ needs.api.result }} claim-worker=${{ needs.claim-worker.result }} feed-worker=${{ needs.feed-worker.result }} tiles-worker=${{ needs.tiles-worker.result }} frontend=${{ needs.frontend.result }}"
+          if [ "${{ needs.changes.result }}" != "success" ]; then
+            echo "::error::changes job did not succeed"
+            exit 1
+          fi
+          for result in \
+            "${{ needs.api.result }}" \
+            "${{ needs.claim-worker.result }}" \
+            "${{ needs.feed-worker.result }}" \
+            "${{ needs.tiles-worker.result }}" \
+            "${{ needs.frontend.result }}"
+          do
+            case "$result" in
+              success|skipped) ;;
+              *)
+                echo "::error::A selected CI job failed or was cancelled ($result)"
+                exit 1
+                ;;
+            esac
+          done
+          echo "CI gate passed."

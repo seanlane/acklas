@@ -1,0 +1,45 @@
+.DS_Store
+# asdf leftover — Pages reads this via asdf and only has Node presets ≤22.23.4.
+# Use mise.toml (local) + .node-version (CI/Pages) instead.
+.tool-versions
+scratch/
+_to_delete/
+# Host-specific systemd units
+/deploy/
+.pr51*
+**/node_modules
+__pycache__/
+**/wrangler.toml
+**/worker-configuration.d.ts
+.wrangler/cache/
+
+*.env
+secrets.env.*
+.env.local
+.env.*.local
+
+# Local SQLite data and poison logs hold unmasked visitor IPs (never commit)
+*.db
+*.db-*
+*.ndjson
+*.ndjson.*
+# Retired local scratch lists — track work in beads (see root AGENTS.md)
+todo
+TODO.md
+.vscode
+
+# bv (beads viewer) local config and caches
+.bv/
+
+# Local PMTiles extracts / preview archives — serve from R2, never commit
+**/*.pmtiles
+
+# ignore API binaries
+api/api-staging
+api/api-prod
+
+# local DuckDB dumps / import artifacts (never commit)
+*.duckdb
+*.duckdb.wal
+prod-import.db
+prod-import.db-*

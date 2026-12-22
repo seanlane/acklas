@@ -1,0 +1,6 @@
+.ipynb_checkpoints
+db_perf_testing/
+.venv
+.cache/
+__pycache__/
+cache/

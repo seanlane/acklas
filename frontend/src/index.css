@@ -1,0 +1,21 @@
+@import './tokens.css';
+@import './chrome.css';
+@import './layout.css';
+
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Chart route: lock the shell to the dynamic viewport so only .dock scrolls. */
+html:has(.chart),
+html:has(.chart) body,
+html:has(.chart) #root,
+html:has(.chart) .App {
+  height: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+}

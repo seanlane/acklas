@@ -1,0 +1,130 @@
+.history-sheet {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 18px 20px 40px;
+  min-height: calc(100dvh - var(--hdr, 48px));
+}
+
+.history-hero h1 {
+  font-family: var(--font-chrome);
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.15;
+}
+
+.history-hero p {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.history-panel {
+  border: 1.5px solid var(--rule);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: var(--paper, transparent);
+}
+
+.history-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.history-error {
+  margin: 0;
+  color: var(--danger, #a11);
+  font-size: 13px;
+}
+
+.history-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.history-presets button,
+.history-panel button[type='submit'] {
+  font: inherit;
+  font-size: 12px;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  background: var(--fog);
+  cursor: pointer;
+}
+
+.history-presets button:disabled,
+.history-panel button[type='submit']:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.history-sql-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.history-panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 8px;
+  border: 1px solid var(--rule);
+  background: var(--fog);
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.history-table-wrap {
+  overflow: auto;
+  max-height: 420px;
+}
+
+.history-panel table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+}
+
+.history-panel th,
+.history-panel td {
+  border-bottom: 1px solid var(--hair, var(--rule));
+  text-align: left;
+  padding: 4px 8px;
+  white-space: nowrap;
+}
+
+.history-panel th {
+  font-weight: 700;
+  position: sticky;
+  top: 0;
+  background: var(--fog);
+}
+
+.history-footnote {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+@media (max-width: 820px) {
+  .history-sheet {
+    padding: 14px 12px 32px;
+  }
+  .history-hero h1 {
+    font-size: 22px;
+  }
+}

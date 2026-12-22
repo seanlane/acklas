@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>acklas OG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600&family=Jost:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #fbf9f2;
+        color: #000;
+      }
+      .card {
+        position: relative;
+        box-sizing: border-box;
+        width: 1200px;
+        height: 630px;
+        background: #fbf9f2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 118px 64px 0;
+      }
+      .world {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 1200px;
+        height: auto;
+        pointer-events: none;
+        z-index: 0;
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 56px);
+        mask-image: linear-gradient(to bottom, transparent 0%, #000 56px);
+      }
+      .wm,
+      .tag {
+        position: relative;
+        z-index: 1;
+      }
+      .wm {
+        font-family: "Jost", "Futura", "Century Gothic", sans-serif;
+        font-weight: 600;
+        font-size: 148px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        line-height: 1;
+        margin: 0;
+      }
+      .wm span {
+        color: #b8621b;
+        letter-spacing: 0;
+        font-size: 0.84em;
+        position: relative;
+        top: -0.04em;
+      }
+      .tag {
+        margin-top: 28px;
+        font-family: "IBM Plex Sans Condensed", "Helvetica Neue Condensed", sans-serif;
+        font-weight: 500;
+        font-size: 36px;
+        letter-spacing: 0.01em;
+        color: #000;
+        line-height: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img class="world" src="og-world.png" alt="" />
+      <p class="wm">ACKL<span>▲</span>S</p>
+      <p class="tag">A territory game played with internet routing.</p>
+    </div>
+  </body>
+</html>

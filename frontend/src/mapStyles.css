@@ -1,0 +1,183 @@
+/* MapLibre chrome + colo banners. 0 radius, 1px black, paper, no shadow. */
+
+.chart-map-root,
+.chart-map,
+.maplibregl-map {
+  font-family: var(--font-data);
+  background: var(--water);
+}
+
+.chart-map-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px;
+  background: var(--fog);
+  border: 1px solid var(--rule);
+  font-family: var(--font-data);
+  font-size: 13px;
+  color: var(--ink);
+  box-sizing: border-box;
+}
+
+.chart-map-fallback p {
+  margin: 0;
+  max-width: 36ch;
+}
+
+.chart-map-fallback .muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Cooperative-gesture flash: paper plate, not MapLibre's dark glass.
+   MapLibre adds .maplibregl-show on blocked one-finger pan / ctrl-less wheel,
+   then drops it after 100ms. Default library CSS is `opacity 1s ease 1s`
+   (1s hold + 1s fade) — tighten so the tip clears quickly. */
+.maplibregl-cooperative-gesture-screen {
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  color: var(--ink);
+  font-family: var(--font-data);
+  font-size: 13px;
+  font-weight: 600;
+  transition: opacity 0.2s ease 0.12s;
+}
+
+.maplibregl-cooperative-gesture-screen.maplibregl-show {
+  opacity: 1;
+  transition: opacity 0.05s;
+}
+
+.maplibregl-ctrl-group {
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--paper);
+}
+
+.maplibregl-ctrl-group button {
+  border-radius: 0;
+  border-bottom: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.maplibregl-ctrl-attrib {
+  font-family: var(--font-data);
+  font-size: 10px;
+  background: var(--paper);
+  border-top: 1px solid var(--ink);
+  border-left: 1px solid var(--ink);
+  border-radius: 0;
+}
+
+.chart-tip.maplibregl-popup {
+  font-family: var(--font-data);
+}
+
+.chart-tip .maplibregl-popup-content {
+  font-family: var(--font-data);
+  font-size: 12px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--paper);
+  box-shadow: none;
+  padding: 3px 6px;
+  color: var(--ink);
+}
+
+.chart-tip .maplibregl-popup-tip {
+  border-top-color: var(--ink);
+}
+
+.chart-tip .maplibregl-popup-content b {
+  font-weight: 700;
+}
+
+.colo-ic {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.colo-ic div {
+  display: inline-block;
+  padding: 1px 5px 2px;
+  font-weight: 700;
+  font-size: 10px;
+  color: #fff;
+  border: 1.5px solid var(--banner-stroke, #000);
+  position: relative;
+  white-space: nowrap;
+}
+
+.colo-ic div::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  margin-left: -4px;
+  border: 4px solid transparent;
+  border-top-color: var(--banner-stroke, #000);
+  border-bottom: 0;
+}
+
+.colo-ic div.dk {
+  color: #000;
+}
+
+/* Held: full kit weight. Featured (top-8): thicker stroke so they lead the field. */
+.colo-ic--held div {
+  border-width: 1.5px;
+}
+
+.colo-ic--featured div {
+  border-width: 2px;
+}
+
+/* Unclaimed: recede — muted ink/hair. Fade the chip (MapLibre sets inline opacity on the marker root). */
+.colo-ic--fog > div {
+  opacity: 0.68;
+  font-weight: 600;
+  border-width: 1px;
+  color: var(--muted);
+}
+
+.colo-ic--fog > div::after {
+  border-width: 3px;
+  margin-left: -3px;
+  bottom: -5px;
+}
+
+/* Cluster: quiet count chip — paper/hair, not a black square competing with IATA. */
+.colo-cluster {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.colo-cluster > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  font-family: var(--font-data);
+  font-weight: 600;
+  font-size: 9px;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  border: 1px solid var(--hair);
+  white-space: nowrap;
+  opacity: 0.75;
+}
+
+.colo-cluster:hover > div {
+  opacity: 1;
+  background: var(--paper);
+}
