@@ -5,6 +5,7 @@ import { Mutex } from 'async-mutex';
 import parseUrl from "parse-url";
 import type { Claim, ClaimSubmission, CFArgs } from './types';
 import { validName as validNameCheck } from './validName';
+import { isBlockedClaimName } from './nameBlocklist';
 import {
 	FORMAT_REGISTRY,
 	buildClaimHeaders,
@@ -165,7 +166,7 @@ const notifyFeedHub = async (env: Env, claimRow: Claim): Promise<void> => {
 
 const ulid = ulidFactory();
 const validName = (name: string, env: Env): boolean =>
-	validNameCheck(name, env.NAME_MAX_LEN);
+	validNameCheck(name, env.NAME_MAX_LEN) && !isBlockedClaimName(name);
 
 const getIPv6StartAddress = (ipStr: string, prefix: number): string => {
 	let ip = IPv6.fromString(ipStr);

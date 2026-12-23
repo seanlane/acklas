@@ -21,6 +21,7 @@ describe('About sheet', () => {
     expect(text).toMatch(/case-sensitive/);
     expect(text).toContain('@ : + - _');
     expect(text).toMatch(/no spaces or periods/i);
+    expect(text).toMatch(/filtering to prevent slurs/i);
     expect(text).toContain('dev.acklas.com/claim/alice.gif');
     expect(text).toMatch(/claims as\s*alice/i);
     expect(text).toMatch(/invalid names are rejected/i);

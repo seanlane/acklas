@@ -10,6 +10,7 @@ Scope: Cloudflare Worker that receives claims, validates/rate-limits them, batch
 - Main worker code: `src/index.ts`
 - Claim formats registry + path parse: `src/formats/` (`parseClaimPathSegment`, `FORMAT_REGISTRY`)
 - Name charset: `src/validName.ts`
+- Slur gate: `src/nameBlocklist.ts` (generated from profanease `Category.SLUR`)
 - Shared types: `src/types.ts`
 - Runtime config: `wrangler.toml` / `wrangler.example.toml`
 
@@ -34,6 +35,7 @@ python3 -m http.server 8765 --directory scratch
 
 Useful scripts:
 
+- `npm run gen-slur-terms` (also runs on postinstall / pretest / predev / deploy)
 - `npm run test`
 - `npm run types`
 - `npm run dev-deploy`
@@ -68,6 +70,7 @@ Local dry preview: on `ENVIRONMENT=dev` **and** a loopback target (`localhost` /
 - Attribution extras on `ClaimSubmission` (ignored by Go `claims.Claim` JSON today): `via` (format key), `ua_class` (`src/uaClass.ts`), optional `src` query (≤32), `referer_origin` (origin only). For history dual-send / analytics — **not** scored; no SQLite migration in the formats epic yet.
 
 - Name validation is in `src/validName.ts` (`validName` / `NAME_CHAR_PATTERN`); max length from `NAME_MAX_LEN` (40). Charset: alnum + `@ : + - _` — **no** `.` (avoids path-suffix name forks; registered `.ext` is peeled before validate) and **no** `/ ^ ! *` (path + shells). Legacy scored names with removed chars may still display; new claims reject them.
+- Slur / hate terms are a separate gate in `src/nameBlocklist.ts`. `scripts/gen-slur-terms.mts` reads English `Category.SLUR` from the `profanease` package (`profanease/langs/en`) and writes gitignored `src/slurTerms.generated.ts` with already-normalized terms. Do not vendor, commit, or hand-edit that list, and do not call `Profanease.check()` (that matcher misses concatenated names). Matching normalizes the claim name (leet, drop separators) and rejects on the same `invalid-name` path as a bad charset. Existing scored names stay until `POST /admin/delete-name`.
 - Batching (Option 2, best-effort per warm isolate): append plain `ClaimSubmission` values under a mutex; the invocation that creates the shared scheduler passes it once to its own `ctx.waitUntil`. Later requests may append / threshold-wake but must not `waitUntil` a foreign promise or retain `Request`/`Response`/`ExecutionContext`. Coalesce window ≤2s; flush via `QUEUE.send(batchEnvelope)` only (never `QUEUE.sendBatch` — that writes independent messages). Split before ≤100 claims or <128 KiB UTF-8 serialized envelope. Not durable across isolate eviction; terminal send failure emits structured telemetry then drops volatile claims.
 - Queue payload format emitted by worker must stay compatible with API parser.
 - Live dock notify is best-effort after HTTP accept: `ctx.waitUntil` → cross-script `FEED_HUB.getByName("global").appendClaim` with a masked recents row (`src/maskIp.ts`). Repeat-skip / limited / invalid / dry-preview skip notify. Notify failure is swallowed; claim TTFB does not wait on the hub. Scoring queue payload is unchanged. Bindings: `wrangler.example.toml` `FEED_HUB` → `feed-staging` / `feed-prod`.
