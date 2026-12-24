@@ -12,7 +12,7 @@ test-api:
 # vitest-pool-workers and `wrangler types` need a wrangler.toml; fall back to the example.
 test-worker:
 	cd claim-worker && ([ -f wrangler.toml ] || cp wrangler.example.toml wrangler.toml)
-	cd claim-worker && npm run test -- --run && npm run types
+	cd claim-worker && npm run gen-slur-terms && npm run test -- --run && npm run types
 
 test-feed:
 	cd feed-worker && ([ -f wrangler.toml ] || cp wrangler.example.toml wrangler.toml)

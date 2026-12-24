@@ -111,7 +111,8 @@ const About = () => {
             <p>
               Names may use letters (<code>a-z</code>, <code>A-Z</code>, case-sensitive), digits 
               (<code>0-9</code>), and special characters (<code>@ : + - _</code>) — no spaces or 
-              periods though, with the exception of the format suffix.
+              periods though, with the exception of the format suffix. Some filtering to prevent slurs 
+              exists as well.
             </p>
             <p>
               A registered format suffix (like <code>.gif</code>) on the path is 

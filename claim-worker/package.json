@@ -2,7 +2,15 @@
   "name": "claim-worker",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
+    "gen-slur-terms": "node scripts/gen-slur-terms.mts",
+    "postinstall": "npm run gen-slur-terms",
+    "predev-deploy": "npm run gen-slur-terms",
+    "preprod-deploy": "npm run gen-slur-terms",
+    "predev": "npm run gen-slur-terms",
+    "prestart": "npm run gen-slur-terms",
+    "pretest": "npm run gen-slur-terms",
     "dev-deploy": "wrangler deploy --env dev",
     "prod-deploy": "wrangler deploy --env prod",
     "dev": "wrangler dev --env dev --port 8787",
@@ -23,6 +31,7 @@
     "itty-router": "^5.0.17",
     "opentype.js": "^2.0.2",
     "parse-url": "^9.2.0",
+    "profanease": "^2.0.3",
     "ulid-workers": "^2.1.0"
   }
 }
