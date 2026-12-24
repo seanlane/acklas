@@ -11,6 +11,8 @@ _to_delete/
 __pycache__/
 **/wrangler.toml
 **/worker-configuration.d.ts
+# Generated from profanease at install/test/dev/deploy — do not vendor the slur list.
+claim-worker/src/slurTerms.generated.ts
 .wrangler/cache/
 
 *.env
@@ -43,3 +45,5 @@ api/api-prod
 *.duckdb.wal
 prod-import.db
 prod-import.db-*
+# br doctor per-run artifacts
+.doctor/
